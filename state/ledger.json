@@ -618,7 +618,8 @@
       "claimedMcpServers": [
         "agy-memory_agy-memory"
       ],
-      "registeredAt": "2026-12-01T04:41:05.966Z"
+      "registeredAt": "2026-12-01T04:41:05.966Z",
+      "nodeId": "R_kgDOV-H90A"
     },
     "agy-pulse": {
       "entrySlug": "cishengfu__agy-pulse",
@@ -683,7 +684,8 @@
       "claimedMcpServers": [
         "agy-pocket_agy-pocket"
       ],
-      "registeredAt": "2026-12-01T04:41:22.155Z"
+      "registeredAt": "2026-12-01T04:41:22.155Z",
+      "nodeId": "R_kgDOV_bDfA"
     },
     "farsight": {
       "entrySlug": "cishengfu__farsight",
