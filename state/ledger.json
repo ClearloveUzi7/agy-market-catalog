@@ -663,8 +663,7 @@
       "claimedMcpServers": [
         "agy-ctx-guard_agy-ctx-guard"
       ],
-      "registeredAt": "2026-12-01T04:41:21.336Z",
-      "nodeId": "R_kgDOV_A8Rg"
+      "registeredAt": "2026-12-01T04:41:21.336Z"
     },
     "agy-pocket": {
       "entrySlug": "cishengfu__agy-pocket",
@@ -681,8 +680,7 @@
       "claimedMcpServers": [
         "agy-pocket_agy-pocket"
       ],
-      "registeredAt": "2026-12-01T04:41:22.155Z",
-      "nodeId": "R_kgDOV_bDfA"
+      "registeredAt": "2026-12-01T04:41:22.155Z"
     },
     "farsight": {
       "entrySlug": "cishengfu__farsight",
@@ -695,8 +693,7 @@
       "claimedSkills": [],
       "claimedAgents": [],
       "claimedMcpServers": [],
-      "registeredAt": "2026-12-01T04:41:23.029Z",
-      "nodeId": "R_kgDOV-H-eg"
+      "registeredAt": "2026-12-01T04:41:23.029Z"
     },
     "agy-aurora-dock": {
       "entrySlug": "cxyy5688__agy-aurora-dock",
