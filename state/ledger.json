@@ -618,7 +618,8 @@
       "claimedMcpServers": [
         "agy-memory_agy-memory"
       ],
-      "registeredAt": "2026-12-01T04:41:05.966Z"
+      "registeredAt": "2026-12-01T04:41:05.966Z",
+      "nodeId": "R_kgDOV-H90A"
     },
     "agy-pulse": {
       "entrySlug": "cishengfu__agy-pulse",
@@ -633,7 +634,8 @@
       "claimedMcpServers": [
         "agy-pulse_agy-pulse"
       ],
-      "registeredAt": "2026-12-01T04:41:06.875Z"
+      "registeredAt": "2026-12-01T04:41:06.875Z",
+      "nodeId": "R_kgDOV_20Cg"
     },
     "agy-scratchpad": {
       "entrySlug": "cishengfu__agy-scratchpad",
@@ -648,7 +650,8 @@
       "claimedMcpServers": [
         "agy-scratchpad_agy-scratchpad"
       ],
-      "registeredAt": "2026-12-01T04:41:07.633Z"
+      "registeredAt": "2026-12-01T04:41:07.633Z",
+      "nodeId": "R_kgDOV_yi3g"
     },
     "agy-ctx-guard": {
       "entrySlug": "cishengfu__agy-ctx-guard",
@@ -663,7 +666,8 @@
       "claimedMcpServers": [
         "agy-ctx-guard_agy-ctx-guard"
       ],
-      "registeredAt": "2026-12-01T04:41:21.336Z"
+      "registeredAt": "2026-12-01T04:41:21.336Z",
+      "nodeId": "R_kgDOV_A8Rg"
     },
     "agy-pocket": {
       "entrySlug": "cishengfu__agy-pocket",
@@ -680,7 +684,8 @@
       "claimedMcpServers": [
         "agy-pocket_agy-pocket"
       ],
-      "registeredAt": "2026-12-01T04:41:22.155Z"
+      "registeredAt": "2026-12-01T04:41:22.155Z",
+      "nodeId": "R_kgDOV_bDfA"
     },
     "farsight": {
       "entrySlug": "cishengfu__farsight",
@@ -693,7 +698,8 @@
       "claimedSkills": [],
       "claimedAgents": [],
       "claimedMcpServers": [],
-      "registeredAt": "2026-12-01T04:41:23.029Z"
+      "registeredAt": "2026-12-01T04:41:23.029Z",
+      "nodeId": "R_kgDOV-H-eg"
     },
     "agy-aurora-dock": {
       "entrySlug": "cxyy5688__agy-aurora-dock",
@@ -791,14 +797,37 @@
       "ownerId": 166036780,
       "repoFullName": "SparkBubble/agy-soul",
       "pluginRoot": ".",
-      "status": "active",
+      "status": "PRIVILEGE_REVIEW",
       "claimedSkills": [
         "soul"
       ],
       "claimedAgents": [],
       "claimedMcpServers": [],
       "registeredAt": "2026-12-02T00:14:23.886Z",
-      "nodeId": "R_kgDOV__8xw"
+      "nodeId": "R_kgDOV__8xw",
+      "lastEscalation": {
+        "fromVersion": "0.3.0",
+        "toVersion": "1.0.0",
+        "severity": "CRITICAL",
+        "reasons": [
+          "HIGH_RISK_SHELL_PATTERN:curl_pipe_shell"
+        ],
+        "escalation": {
+          "addedBadges": [],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [],
+          "addedHostEnhancementKinds": [],
+          "addedMcpServers": [],
+          "rulesTokenDelta": 0,
+          "suspiciousShellFindings": [
+            {
+              "file": "core/market.mjs",
+              "pattern": "curl_pipe_shell"
+            }
+          ]
+        },
+        "detectedAt": "2026-12-13T23:02:28.043Z"
+      }
     },
     "antigravity-dashboard": {
       "entrySlug": "helloworldgithub114__antigravity-dashboard",
