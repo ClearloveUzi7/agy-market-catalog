@@ -2949,3 +2949,57 @@ test('Issue #6: YAML parser, submission schema, validator, and catalog compiler 
     'assets/custom/**',
   ]);
 });
+
+test('evaluateSubmission keys versions-lock by release tag SemVer when plugin.json version lags behind tag (Issue #66)', () => {
+  const entry = validateSingleEntryFile(
+    'alice__lagging-manifest.yml',
+    `url: https://github.com/alice/lagging-manifest\ncategory: productivity\ndescription:\n  zh: 标签版本键测试\n  en: Tag version lock key regression test.\n`,
+  );
+  const tarV032WithStaleManifest = makeSampleTarball({}, { name: 'lagging-manifest', version: '0.3.1' });
+  const nowMs = Date.parse('2026-12-04T02:24:31Z');
+  const approved = evaluateSubmission({
+    entry,
+    repoMeta: {
+      id: 42066,
+      owner: { id: 4201, login: 'alice' },
+      full_name: 'alice/lagging-manifest',
+      created_at: '2026-12-01T00:00:00Z',
+      stargazers_count: 5,
+    },
+    commits: makeCommits(3),
+    releaseInfo: {
+      tagName: 'v0.3.2',
+      commitSha: COMMIT_B,
+      tarballUrl: 'https://example.com/v0.3.2.tar.gz',
+      hasPrebuiltReleaseAsset: true,
+    },
+    tarballBuffer: tarV032WithStaleManifest,
+    ledger: { schemaVersion: 1, entries: {} },
+    versionsLock: { schemaVersion: 1, locks: {} },
+    nowMs,
+  });
+
+  assert.equal(approved.status, 'APPROVED');
+  const lock = approved.versionsLock.locks['alice__lagging-manifest'];
+  assert.equal(lock.latest, '0.3.2');
+  assert.ok(lock.versions['0.3.2'], 'Expected lock entry under tag semver 0.3.2');
+  assert.equal(lock.versions['0.3.1'], undefined, 'Must not bind v0.3.2 commitSha under stale manifest key 0.3.1');
+  assert.ok(
+    approved.warnings.some((w) => w.includes('WARN_VERSION_MISMATCH')),
+    'Expected WARN_VERSION_MISMATCH warning',
+  );
+
+  // Subsequent sync seeing older v0.3.1 (COMMIT_A) and locked v0.3.2 (COMMIT_B) must NOT false-positive TAG_MUTATION_BLOCKED
+  const syncOut = evaluateRepoSyncUpdate({
+    ledgerRecord: approved.ledger.entries['lagging-manifest'],
+    lockRecord: lock,
+    repoAtOldSlug: { id: 42066, full_name: 'alice/lagging-manifest' },
+    repoByNumericId: { id: 42066, owner: { id: 4201 }, full_name: 'alice/lagging-manifest', stargazers_count: 5 },
+    releases: [
+      { tagName: 'v0.3.1', commitSha: COMMIT_A, tarballUrl: 'https://example.com/v0.3.1.tar.gz' },
+      { tagName: 'v0.3.2', commitSha: COMMIT_B, tarballUrl: 'https://example.com/v0.3.2.tar.gz' },
+    ],
+  });
+  assert.equal(syncOut.ledgerRecord.status, 'active');
+  assert.equal(syncOut.lockRecord.latest, '0.3.2');
+});

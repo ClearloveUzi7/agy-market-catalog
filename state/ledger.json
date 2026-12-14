@@ -480,34 +480,14 @@
       "ownerId": 351514321,
       "repoFullName": "wain1911/agy-notify",
       "pluginRoot": ".",
-      "status": "PRIVILEGE_REVIEW",
+      "status": "active",
       "claimedSkills": [],
       "claimedAgents": [],
       "claimedMcpServers": [
         "agy-notify_notify"
       ],
       "registeredAt": "2026-11-28T10:24:57.328Z",
-      "nodeId": "R_kgDOV-_fTQ",
-      "lastEscalation": {
-        "fromVersion": "1.0.3",
-        "toVersion": "1.0.4",
-        "severity": "CRITICAL",
-        "reasons": [
-          "PATCH_BUMP_HIGH_PRIVILEGE_ADDITION"
-        ],
-        "escalation": {
-          "addedBadges": [],
-          "addedRemoteDomains": [],
-          "addedHookEvents": [],
-          "addedHostEnhancementKinds": [
-            "app-asar"
-          ],
-          "addedMcpServers": [],
-          "rulesTokenDelta": 0,
-          "suspiciousShellFindings": []
-        },
-        "detectedAt": "2026-12-10T17:55:27.064Z"
-      }
+      "nodeId": "R_kgDOV-_fTQ"
     },
     "azure-drop": {
       "entrySlug": "a16nights__antigravity-azure-drop",
@@ -883,7 +863,7 @@
       "ownerId": 197564374,
       "repoFullName": "ClearloveUzi7/antigravity-auto-continue",
       "pluginRoot": ".",
-      "status": "TAG_MUTATION_BLOCKED",
+      "status": "active",
       "claimedSkills": [],
       "claimedAgents": [],
       "claimedMcpServers": [

@@ -182,12 +182,21 @@ export function evaluateSubmission({
   }
 
   // Tag / digest immutability check against versions-lock.json
+  // Always key versions-lock.json by the Git release tag's SemVer (matching sync-releases.mjs)
+  // so a stale plugin.json version inside a newer tag never collides with an earlier tag.
+  const releaseTagSemver = parseSemver(releaseInfo.tagName);
+  const lockVersion = releaseTagSemver?.version || inspected.version;
+  if (releaseTagSemver && inspected.version !== lockVersion) {
+    warnings.push(
+      `WARN_VERSION_MISMATCH: plugin.json version "${inspected.version}" differs from release tag "${releaseInfo.tagName}"; locking under "${lockVersion}"`,
+    );
+  }
   const existingLock = nextLocks.locks[entry.entrySlug];
-  if (existingLock?.versions?.[inspected.version]) {
-    const prevVer = existingLock.versions[inspected.version];
+  if (existingLock?.versions?.[lockVersion]) {
+    const prevVer = existingLock.versions[lockVersion];
     if (prevVer.commitSha !== releaseInfo.commitSha || prevVer.sha256 !== inspected.sha256) {
       throw new Error(
-        `ERR_TAG_MUTATION_BLOCKED: Version ${inspected.version} (${releaseInfo.tagName}) mutated commitSha or tarball sha256`,
+        `ERR_TAG_MUTATION_BLOCKED: Version ${lockVersion} (${releaseInfo.tagName}) mutated commitSha or tarball sha256`,
       );
     }
   }
@@ -230,10 +239,10 @@ export function evaluateSubmission({
 
   const prevVersions = existingLock?.versions || {};
   nextLocks.locks[entry.entrySlug] = {
-    latest: inspected.version,
+    latest: lockVersion,
     versions: {
       ...prevVersions,
-      [inspected.version]: {
+      [lockVersion]: {
         gitTag: releaseInfo.tagName,
         commitSha: releaseInfo.commitSha,
         tarballUrl: releaseInfo.tarballUrl,
