@@ -1050,8 +1050,7 @@
       "claimedMcpServers": [
         "agy-file-menu_agy-file-menu-daemon"
       ],
-      "registeredAt": "2026-12-08T13:16:19.948Z",
-      "nodeId": "R_kgDOWLRSJw"
+      "registeredAt": "2026-12-08T13:16:19.948Z"
     },
     "agy-gemini-companion": {
       "entrySlug": "koikoyuki__agy-gemini-companion",
