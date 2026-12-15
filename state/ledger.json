@@ -1096,7 +1096,8 @@
       "claimedSkills": [],
       "claimedAgents": [],
       "claimedMcpServers": [],
-      "registeredAt": "2026-12-15T03:10:50.009Z"
+      "registeredAt": "2026-12-15T03:10:50.009Z",
+      "nodeId": "R_kgDOWI383Q"
     }
   }
 }
