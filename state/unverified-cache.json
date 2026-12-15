@@ -6358,6 +6358,91 @@
       "updatedAt": "2026-11-21T14:56:33Z"
     },
     {
+      "id": "aster-sirius-gemigemi__agy-meme",
+      "canonicalName": "agy-meme",
+      "scopedName": "aster-sirius-gemigemi--agy-meme",
+      "forceScopedInstall": true,
+      "displayName": "agy-meme",
+      "description": {
+        "zh": "哈基米双向表情图库。按名称或情绪选图，收藏聊天里的新表情，导入或分享个人图包。",
+        "en": "哈基米双向表情图库。按名称或情绪选图，收藏聊天里的新表情，导入或分享个人图包。"
+      },
+      "version": "0.2.0",
+      "gitTag": "v0.2.0",
+      "commitSha": "bb07761a586faea82d385a50c299af0e756f0c3f",
+      "repository": {
+        "url": "https://github.com/Aster-Sirius-gemigemi/agy-meme",
+        "repositoryId": 1468711145,
+        "ownerId": 360206407,
+        "stars": 60,
+        "pluginRoot": ".",
+        "pushedAt": "2026-12-02T05:40:23Z"
+      },
+      "distribution": {
+        "tarballUrl": "https://github.com/Aster-Sirius-gemigemi/agy-meme/archive/bb07761a586faea82d385a50c299af0e756f0c3f.tar.gz",
+        "sha256": "40e12a761b587ae94eca9e81eb9b935da96e46e88885319bd84090bd7f9636bd",
+        "sizeBytes": 16928249,
+        "npmMirrorPkg": null,
+        "preservePaths": []
+      },
+      "media": {
+        "iconUrl": "https://azwosile.github.io/agy-market-catalog/icons/aster-sirius-gemigemi__agy-meme.png",
+        "screenshots": []
+      },
+      "taxonomy": {
+        "categories": [
+          "creative-media",
+          "agents-reasoning"
+        ],
+        "tags": [
+          "reasoning",
+          "media",
+          "sidebar",
+          "mcp"
+        ],
+        "platforms": [
+          "win32",
+          "darwin",
+          "linux"
+        ],
+        "taxonomyVersion": 2
+      },
+      "capabilities": {
+        "badges": [
+          "global-rules",
+          "sidecar-ui",
+          "mcp-stdio",
+          "host-enhancement"
+        ],
+        "rulesEstimatedTokens": 196,
+        "mcpServers": [
+          "agy-meme_stickers"
+        ],
+        "mcpRemoteDomains": [],
+        "hookEvents": [],
+        "hostEnhancementKind": [
+          "app-asar",
+          "cdp"
+        ]
+      },
+      "authenticity": {
+        "score": 1,
+        "compatTier": "native",
+        "scorerVersion": 1
+      },
+      "structuralMeta": {
+        "strictManifest": true,
+        "hasLicense": false,
+        "hasSuggestedPrompts": false,
+        "hasCompanion": false,
+        "hasCiTests": true
+      },
+      "discoverySources": [
+        "cli-repo"
+      ],
+      "updatedAt": "2026-12-02T05:34:36Z"
+    },
+    {
       "id": "asteria-core__biome",
       "canonicalName": "biome",
       "scopedName": "asteria-core--biome",
@@ -53093,6 +53178,12 @@
       "defaultBytes": 5444,
       "zhBytes": 0,
       "enBytes": 5444,
+      "isBilingual": false
+    },
+    "aster-sirius-gemigemi__agy-meme": {
+      "defaultBytes": 7918,
+      "zhBytes": 7918,
+      "enBytes": 0,
       "isBilingual": false
     },
     "asteria-core__biome": {
