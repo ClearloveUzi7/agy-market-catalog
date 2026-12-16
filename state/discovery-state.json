@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 1,
+  "runCount": 1,
+  "watermarks": {
+    "Q1-topic-plural": "2026-12-16T08:49:15Z",
+    "Q2-name-plural": "2026-12-16T08:49:15Z",
+    "Q2-name-agy-prefix": "2026-12-16T08:49:15Z"
+  },
+  "pendingIntervals": {
+    "Q1-topic-singular": [
+      {
+        "loMs": 1735689600000,
+        "hiMs": 1766550277692,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1766550278692,
+        "hiMs": 1781980617038,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1781980618038,
+        "hiMs": 1789695786711,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1789695787711,
+        "hiMs": 1793553371547,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1793553372547,
+        "hiMs": 1795482163965,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1795482164965,
+        "hiMs": 1797410955384,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 2,
+        "isIncremental": true
+      }
+    ],
+    "Q1-topic-plural": [],
+    "Q2-name-singular": [
+      {
+        "loMs": 1735689600000,
+        "hiMs": 1797410955384,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 7,
+        "isIncremental": true
+      }
+    ],
+    "Q2-name-plural": [],
+    "Q2-name-agy-prefix": [],
+    "Q2-readme-plugin-json": [
+      {
+        "loMs": 1735689600000,
+        "hiMs": 1766550277692,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1766550278692,
+        "hiMs": 1781980617038,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1781980618038,
+        "hiMs": 1789695786711,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1789695787711,
+        "hiMs": 1793553371547,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1793553372547,
+        "hiMs": 1795482163965,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1795482164965,
+        "hiMs": 1797410955384,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": true
+      }
+    ],
+    "Q2-topic-antigravity-qualified": [
+      {
+        "loMs": 1735689600000,
+        "hiMs": 1766550277692,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1766550278692,
+        "hiMs": 1781980617038,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1781980618038,
+        "hiMs": 1789695786711,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1789695787711,
+        "hiMs": 1793553371547,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1793553372547,
+        "hiMs": 1797410955384,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": true
+      }
+    ],
+    "Q2-topic-google-antigravity-qualified": [
+      {
+        "loMs": 1735689600000,
+        "hiMs": 1797410955384,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 3,
+        "isIncremental": true
+      }
+    ],
+    "Q2-readme-antigravity-sidecar": [
+      {
+        "loMs": 1735689600000,
+        "hiMs": 1797410955384,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 5,
+        "isIncremental": true
+      }
+    ],
+    "Q2-readme-antigravity-mcp-rules": [
+      {
+        "loMs": 1735689600000,
+        "hiMs": 1766550277692,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1766550278692,
+        "hiMs": 1781980617038,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1781980618038,
+        "hiMs": 1789695786711,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1789695787711,
+        "hiMs": 1797410955384,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": true
+      }
+    ],
+    "Q2-readme-antigravity-mcp-plugins-dir": [
+      {
+        "loMs": 1735689600000,
+        "hiMs": 1766550277692,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1766550278692,
+        "hiMs": 1781980617038,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1781980618038,
+        "hiMs": 1789695786711,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": false
+      },
+      {
+        "loMs": 1789695787711,
+        "hiMs": 1797410955384,
+        "starClause": "",
+        "sizeClause": "",
+        "startPage": 1,
+        "isIncremental": true
+      }
+    ]
+  },
+  "bandit": {
+    "gamma": 0.92,
+    "arms": {
+      "code:C1-schema": {
+        "discountedReward": 0,
+        "discountedCost": 1,
+        "discountedPulls": 1,
+        "totalPulls": 1,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2026-12-16T08:49:15.384Z"
+      },
+      "code:C10-plugin-agy": {
+        "discountedReward": 0,
+        "discountedCost": 0,
+        "discountedPulls": 0,
+        "totalPulls": 0,
+        "runsSinceLastPull": 1,
+        "lastPulledAt": null
+      },
+      "code:C11-skill-agy": {
+        "discountedReward": 0,
+        "discountedCost": 0,
+        "discountedPulls": 0,
+        "totalPulls": 0,
+        "runsSinceLastPull": 1,
+        "lastPulledAt": null
+      },
+      "code:C12-rules-agy": {
+        "discountedReward": 0,
+        "discountedCost": 0,
+        "discountedPulls": 0,
+        "totalPulls": 0,
+        "runsSinceLastPull": 1,
+        "lastPulledAt": null
+      },
+      "code:C2-sidecar": {
+        "discountedReward": 11.410714,
+        "discountedCost": 3,
+        "discountedPulls": 3,
+        "totalPulls": 3,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2026-12-16T08:49:15.384Z"
+      },
+      "code:C3-companion": {
+        "discountedReward": 0,
+        "discountedCost": 1,
+        "discountedPulls": 1,
+        "totalPulls": 1,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2026-12-16T08:49:15.384Z"
+      },
+      "code:C4-dotdir": {
+        "discountedReward": 0.5,
+        "discountedCost": 3,
+        "discountedPulls": 3,
+        "totalPulls": 3,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2026-12-16T08:49:15.384Z"
+      },
+      "code:C5a-agents": {
+        "discountedReward": 0,
+        "discountedCost": 1,
+        "discountedPulls": 1,
+        "totalPulls": 1,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2026-12-16T08:49:15.384Z"
+      },
+      "code:C5b-agent": {
+        "discountedReward": 0,
+        "discountedCost": 0,
+        "discountedPulls": 0,
+        "totalPulls": 0,
+        "runsSinceLastPull": 1,
+        "lastPulledAt": null
+      },
+      "code:C6a-sidecar-uri": {
+        "discountedReward": 0,
+        "discountedCost": 0,
+        "discountedPulls": 0,
+        "totalPulls": 0,
+        "runsSinceLastPull": 1,
+        "lastPulledAt": null
+      },
+      "code:C6b-custom-uri": {
+        "discountedReward": 0,
+        "discountedCost": 0,
+        "discountedPulls": 0,
+        "totalPulls": 0,
+        "runsSinceLastPull": 1,
+        "lastPulledAt": null
+      },
+      "code:C7-hooks": {
+        "discountedReward": 0,
+        "discountedCost": 0,
+        "discountedPulls": 0,
+        "totalPulls": 0,
+        "runsSinceLastPull": 1,
+        "lastPulledAt": null
+      },
+      "code:C8-mcp": {
+        "discountedReward": 0,
+        "discountedCost": 0,
+        "discountedPulls": 0,
+        "totalPulls": 0,
+        "runsSinceLastPull": 1,
+        "lastPulledAt": null
+      },
+      "code:C9-prompts": {
+        "discountedReward": 0,
+        "discountedCost": 0,
+        "discountedPulls": 0,
+        "totalPulls": 0,
+        "runsSinceLastPull": 1,
+        "lastPulledAt": null
+      },
+      "Q1-topic-plural": {
+        "discountedReward": 4.056548,
+        "discountedCost": 2,
+        "discountedPulls": 2,
+        "totalPulls": 2,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2026-12-16T08:49:15.384Z"
+      },
+      "Q1-topic-singular": {
+        "discountedReward": 3.306548,
+        "discountedCost": 6,
+        "discountedPulls": 6,
+        "totalPulls": 6,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2026-12-16T08:49:15.384Z"
+      },
+      "Q2-name-agy-prefix": {
+        "discountedReward": 0,
+        "discountedCost": 1,
+        "discountedPulls": 1,
+        "totalPulls": 1,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2026-12-16T08:49:15.384Z"
+      },
+      "Q2-name-plural": {
+        "discountedReward": 1.395833,
+        "discountedCost": 2,
+        "discountedPulls": 2,
+        "totalPulls": 2,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2026-12-16T08:49:15.384Z"
+      },
+      "Q2-name-singular": {
+        "discountedReward": 1.604167,
+        "discountedCost": 6,
+        "discountedPulls": 6,
+        "totalPulls": 6,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2026-12-16T08:49:15.384Z"
+      },
+      "Q2-readme-antigravity-mcp-plugins-dir": {
+        "discountedReward": 0.785714,
+        "discountedCost": 3,
+        "discountedPulls": 3,
+        "totalPulls": 3,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2026-12-16T08:49:15.384Z"
+      },
+      "Q2-readme-antigravity-mcp-rules": {
+        "discountedReward": 0.25,
+        "discountedCost": 3,
+        "discountedPulls": 3,
+        "totalPulls": 3,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2026-12-16T08:49:15.384Z"
+      },
+      "Q2-readme-antigravity-sidecar": {
+        "discountedReward": 5.583333,
+        "discountedCost": 4,
+        "discountedPulls": 4,
+        "totalPulls": 4,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2026-12-16T08:49:15.384Z"
+      },
+      "Q2-readme-plugin-json": {
+        "discountedReward": 0.535714,
+        "discountedCost": 5,
+        "discountedPulls": 5,
+        "totalPulls": 5,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2026-12-16T08:49:15.384Z"
+      },
+      "Q2-topic-antigravity-qualified": {
+        "discountedReward": 1.181548,
+        "discountedCost": 4,
+        "discountedPulls": 4,
+        "totalPulls": 4,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2026-12-16T08:49:15.384Z"
+      },
+      "Q2-topic-google-antigravity-qualified": {
+        "discountedReward": 11.889881,
+        "discountedCost": 2,
+        "discountedPulls": 2,
+        "totalPulls": 2,
+        "runsSinceLastPull": 0,
+        "lastPulledAt": "2026-12-16T08:49:15.384Z"
+      }
+    }
+  },
+  "autoTopics": {
+    "gemini-cli-extension": {
+      "topic": "gemini-cli-extension",
+      "validCount": 14,
+      "negCount": 3,
+      "smoothedPrecision": 0.6364,
+      "queryId": "Q-auto-topic:gemini-cli-extension",
+      "query": "topic:gemini-cli-extension archived:false",
+      "discoveredAt": "2026-12-16T08:49:15.384Z"
+    },
+    "antigravity-skills": {
+      "topic": "antigravity-skills",
+      "validCount": 9,
+      "negCount": 1,
+      "smoothedPrecision": 0.6,
+      "queryId": "Q-auto-topic:antigravity-skills",
+      "query": "topic:antigravity-skills archived:false",
+      "discoveredAt": "2026-12-16T08:49:15.384Z"
+    },
+    "notion": {
+      "topic": "notion",
+      "validCount": 7,
+      "negCount": 0,
+      "smoothedPrecision": 0.5833,
+      "queryId": "Q-auto-topic:notion",
+      "query": "topic:notion archived:false",
+      "discoveredAt": "2026-12-16T08:49:15.384Z"
+    },
+    "wsl": {
+      "topic": "wsl",
+      "validCount": 7,
+      "negCount": 0,
+      "smoothedPrecision": 0.5833,
+      "queryId": "Q-auto-topic:wsl",
+      "query": "topic:wsl archived:false",
+      "discoveredAt": "2026-12-16T08:49:15.384Z"
+    },
+    "ai-coding": {
+      "topic": "ai-coding",
+      "validCount": 9,
+      "negCount": 2,
+      "smoothedPrecision": 0.5625,
+      "queryId": "Q-auto-topic:ai-coding",
+      "query": "topic:ai-coding archived:false",
+      "discoveredAt": "2026-12-16T08:49:15.384Z"
+    },
+    "mcp-app": {
+      "topic": "mcp-app",
+      "validCount": 11,
+      "negCount": 4,
+      "smoothedPrecision": 0.55,
+      "queryId": "Q-auto-topic:mcp-app",
+      "query": "topic:mcp-app archived:false",
+      "discoveredAt": "2026-12-16T08:49:15.384Z"
+    },
+    "token-usage": {
+      "topic": "token-usage",
+      "validCount": 7,
+      "negCount": 1,
+      "smoothedPrecision": 0.5385,
+      "queryId": "Q-auto-topic:token-usage",
+      "query": "topic:token-usage archived:false",
+      "discoveredAt": "2026-12-16T08:49:15.384Z"
+    },
+    "context-window": {
+      "topic": "context-window",
+      "validCount": 7,
+      "negCount": 2,
+      "smoothedPrecision": 0.5,
+      "queryId": "Q-auto-topic:context-window",
+      "query": "topic:context-window archived:false",
+      "discoveredAt": "2026-12-16T08:49:15.384Z"
+    },
+    "windows": {
+      "topic": "windows",
+      "validCount": 12,
+      "negCount": 8,
+      "smoothedPrecision": 0.48,
+      "queryId": "Q-auto-topic:windows",
+      "query": "topic:windows archived:false",
+      "discoveredAt": "2026-12-16T08:49:15.384Z"
+    },
+    "statusline": {
+      "topic": "statusline",
+      "validCount": 8,
+      "negCount": 4,
+      "smoothedPrecision": 0.4706,
+      "queryId": "Q-auto-topic:statusline",
+      "query": "topic:statusline archived:false",
+      "discoveredAt": "2026-12-16T08:49:15.384Z"
+    }
+  },
+  "discoveredAggregators": {},
+  "saturatedMonorepos": {},
+  "updatedAt": "2026-12-16T08:49:15.384Z"
+}

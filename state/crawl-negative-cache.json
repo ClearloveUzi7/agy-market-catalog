@@ -8,6 +8,19 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "404kidwiz/antigravity-action-launchpad": {
+      "repositoryId": 1473922984,
+      "headSha": "ad6326f32eab45acfd3f68c2f5de918c345d2dc1",
+      "pushedAt": "2026-12-11T09:13:55Z",
+      "reason": "ERR_UNBUNDLED_NPM_DEPS",
+      "policyClass": "fixable_packaging",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-16T20:49:15.384Z",
+      "retryAfter": "2026-12-16T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "47thtechcorner/raycodes_i-have-adhd": {
       "repositoryId": 1364974780,
       "headSha": "07bce0b65544df7fab00686191e2ab3793499158",
@@ -42,6 +55,19 @@
       "reason": "ERR_NOT_ANTIGRAVITY_PLUGIN",
       "checkedAt": "2026-11-24T22:45:24.252Z",
       "retryAfter": "2026-12-01T22:45:24.252Z"
+    },
+    "a7s-ai/a7s": {
+      "repositoryId": 1491247026,
+      "headSha": "6948f04954af7451ebf78f1eedf0139e87c41448",
+      "pushedAt": "2026-12-16T08:52:50Z",
+      "reason": "ERR_FOREIGN_HOST_CLAUDE",
+      "policyClass": "default",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T20:49:15.384Z",
+      "retryAfter": "2026-12-19T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "abeansits/mid-flight": {
       "repositoryId": 1168304160,
@@ -80,10 +106,16 @@
     },
     "acking-you/liftgate": {
       "repositoryId": 1457889244,
-      "headSha": "121d97e420731cf641dce59c8b17720bfcc031a8",
+      "headSha": "e8456246bf9bf2521b3a204cfd8cda74e94e35e8",
+      "pushedAt": "2026-12-14T18:48:06Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "addyosmani/agent-skills": {
       "repositoryId": 1158722119,
@@ -162,6 +194,19 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "aklkbqx/agy-swap": {
+      "repositoryId": 1295161353,
+      "headSha": "1f6c2dcde4c35350e525132667f5a82eb0c1b8db",
+      "pushedAt": "2026-12-16T05:55:42Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "alandvo/alandvo": {
       "repositoryId": 1408246148,
       "headSha": "b743116245709f9a12e22b3bbdd6f5e7f2cf6df9",
@@ -197,6 +242,19 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "amlyczz/dsh-agy-link": {
+      "repositoryId": 1339101586,
+      "headSha": "71147ff044b864513d80e7b8ab0d60313cd0539e",
+      "pushedAt": "2026-12-16T05:04:13Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "amrtawfik160/bb-plugin-antigravity": {
       "repositoryId": 1356237117,
       "headSha": "e11843bdc6fd00c2c53c71261b4e423bceea47cb",
@@ -206,10 +264,16 @@
     },
     "anglee0323/agy-switch": {
       "repositoryId": 1371076232,
-      "headSha": "815714f9ef431233f663a3c9910071a683de7e5d",
+      "headSha": "e986818e8f8c924eb4e0b011c86d9faf6b96462a",
+      "pushedAt": "2026-12-01T23:00:27Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-22T08:49:15.384Z",
+      "retryAfter": "2026-12-22T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "anhmtk/agentshare-mcp": {
       "repositoryId": 1209130090,
@@ -218,12 +282,44 @@
       "checkedAt": "2026-11-24T22:45:24.252Z",
       "retryAfter": "2026-12-01T22:45:24.252Z"
     },
+    "anshhh0306/agy-forge": {
+      "repositoryId": 1487742639,
+      "headSha": "8d37f7e85c82749c6ba87450901c9390eb241830",
+      "pushedAt": "2026-12-11T07:20:17Z",
+      "reason": "ERR_UNBUNDLED_NPM_DEPS",
+      "policyClass": "fixable_packaging",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-16T20:49:15.384Z",
+      "retryAfter": "2026-12-16T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "antigravity-cn-community/antigravity-chinese-localization": {
       "repositoryId": 1248716248,
-      "headSha": "e66b5151cc4e09fb825b1ec0846d720ded7131dc",
+      "headSha": "342ea68d08b7f5372ba935b8873a319b09adaedd",
+      "pushedAt": "2026-12-16T05:22:22Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "aqua5230/usage": {
+      "repositoryId": 1241441590,
+      "headSha": "2d81416fa5a765f931956af3da39650dd6a867c0",
+      "pushedAt": "2026-12-16T07:51:30Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "arsxxi/iterative-dev-workflow": {
       "repositoryId": 1307748022,
@@ -276,10 +372,16 @@
     },
     "arthurcavallari/antigravity-sidecar-kit": {
       "repositoryId": 1426591030,
-      "headSha": "b185b7172d63c3ce71afd78505a5f20f9fe15cb7",
+      "headSha": "0a4ad564f0428fb731084ed34e74544e48bc22dd",
+      "pushedAt": "2026-12-10T05:31:23Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "assforge/antigravity-plugin-cc": {
       "repositoryId": 1315730827,
@@ -344,6 +446,19 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "azwosile/agy-market": {
+      "repositoryId": 1468650761,
+      "headSha": "e898e47083cd5a2589dc45b0bec25805b924b5cb",
+      "pushedAt": "2026-12-09T01:37:12Z",
+      "reason": "SKIP_TRACK1_OR_INELIGIBLE",
+      "policyClass": "default",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-23T08:49:15.384Z",
+      "retryAfter": "2026-12-23T08:49:15.384Z",
+      "validatorVersion": 3
+    },
     "azwosile/agy-market-catalog": {
       "repositoryId": 1468651451,
       "headSha": "c0e1aba85f4ee8fb981f15cef772fd9fec4f7dc3",
@@ -357,6 +472,19 @@
       "reason": "ERR_NOT_ANTIGRAVITY_PLUGIN",
       "checkedAt": "2026-11-24T22:45:24.252Z",
       "retryAfter": "2026-12-01T22:45:24.252Z"
+    },
+    "badrisnarayanan/antigravity-claude-proxy": {
+      "repositoryId": 1119580695,
+      "headSha": "d01e797a681ae748f6d04c12ca1cb0160cb758da",
+      "pushedAt": "2026-12-15T17:07:56Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "balloutcode/ecc-cursor": {
       "repositoryId": 1464401293,
@@ -421,6 +549,19 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "bileneret/context-tally": {
+      "repositoryId": 1474240637,
+      "headSha": "1eaf4ca607c4480a68387b74482c04e8e0f83693",
+      "pushedAt": "2026-12-03T23:26:57Z",
+      "reason": "ERR_UNBUNDLED_NPM_DEPS",
+      "policyClass": "fixable_packaging",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T08:49:15.384Z",
+      "retryAfter": "2026-12-17T08:49:15.384Z",
+      "validatorVersion": 3
+    },
     "bitq-m/awesome-antigravity-plugins": {
       "repositoryId": 1468167288,
       "headSha": "24988c2e473c484c3a95e8f9caff284df89bee3b",
@@ -473,9 +614,15 @@
     "boulea7/agy-mcp": {
       "repositoryId": 1243868004,
       "headSha": "8829f5e0e23356b7591921e0b5ae387ad4128223",
+      "pushedAt": "2026-10-14T00:16:57Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-28T08:49:15.384Z",
+      "retryAfter": "2026-12-28T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "brandingflux/notchgent": {
       "repositoryId": 1405902133,
@@ -498,12 +645,44 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "buddy-further/hachimia": {
+      "repositoryId": 1463787335,
+      "headSha": "f92474ee97bc2e44b2c8f874fcf7852882bd96c8",
+      "pushedAt": "2026-12-16T03:36:40Z",
+      "reason": "ERR_REPO_INELIGIBLE",
+      "policyClass": "terminal",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-31T08:49:15.384Z",
+      "retryAfter": "2026-12-31T08:49:15.384Z",
+      "validatorVersion": 3
+    },
     "buiquangvu235/antigravity-skills-engine": {
       "repositoryId": 1459165824,
       "headSha": "11ea9bc84d1780355484f9af8f54619a898c310a",
-      "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T22:45:24.252Z",
-      "retryAfter": "2026-12-01T22:45:24.252Z"
+      "pushedAt": null,
+      "reason": "ERR_REPO_NOT_FOUND",
+      "policyClass": "terminal",
+      "failureCount": 1,
+      "firstSeenAt": "2026-11-24T22:45:24.252Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2027-01-15T08:49:15.384Z",
+      "retryAfter": "2027-01-15T08:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "bulkpublish/bulkpublish-ai-toolkit": {
+      "repositoryId": 1207936053,
+      "headSha": "7e5beaab9703364f068102245de1e8d0063b98bc",
+      "pushedAt": "2026-12-15T07:56:01Z",
+      "reason": "ERR_FOREIGN_HOST_CLAUDE",
+      "policyClass": "default",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T20:49:15.384Z",
+      "retryAfter": "2026-12-19T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "businesskitai/businesskit": {
       "repositoryId": 1309849046,
@@ -532,6 +711,19 @@
       "reason": "ERR_MISSING_PLUGIN_JSON",
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
+    },
+    "cafetechne/antigravity-link-extension": {
+      "repositoryId": 1142132744,
+      "headSha": "c2f8638ceaec2b7ee98cacc519a694025b91b037",
+      "pushedAt": "2026-12-15T20:39:50Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "canonry/agent-human-communication": {
       "repositoryId": 1470754235,
@@ -575,6 +767,19 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "chanpajn/antigravity-langpack": {
+      "repositoryId": 1468774603,
+      "headSha": "8940711a9b410820dd29c7762e0ca93158e5cf7d",
+      "pushedAt": "2026-12-14T07:05:53Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "chanwoo040531/antigravity-plugin-cc": {
       "repositoryId": 1280969100,
       "headSha": "eae957794d537f10ab2fa6d6f7eaf4515a4d39dc",
@@ -589,12 +794,38 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "chipfighter/context-attachment-manager": {
+      "repositoryId": 1384702527,
+      "headSha": "c242c88c666f46e0893d7d4b29183a9b4688eed6",
+      "pushedAt": "2026-12-16T08:33:57Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "cholf5/tokenmetry": {
       "repositoryId": 1272491416,
       "headSha": "dff6b49a4112e8980d23f717bfd117c3c653574d",
       "reason": "ERR_NOT_ANTIGRAVITY_PLUGIN",
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
+    },
+    "chromedevtools/chrome-devtools-mcp": {
+      "repositoryId": 1054793726,
+      "headSha": "8c6159ed34145b0010343e89996c508dbfbdabec",
+      "pushedAt": "2026-12-15T17:58:09Z",
+      "reason": "ERR_FOREIGN_HOST_CLAUDE",
+      "policyClass": "default",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T20:49:15.384Z",
+      "retryAfter": "2026-12-19T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "claw0gang/antigravity-plugin": {
       "repositoryId": 1365093464,
@@ -603,12 +834,51 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "cli117/antigravity-hakimi": {
+      "repositoryId": 1458010524,
+      "headSha": "790a8fa02b4e3c13690d5535dc2de0b14e2f4bcc",
+      "pushedAt": "2026-12-14T07:06:25Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "clyeh/agy-harnessless": {
+      "repositoryId": 1355404628,
+      "headSha": "b0d86d2c0d33ce55e58f49ee44a4a35bb6a7592d",
+      "pushedAt": "2026-12-08T08:49:13Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
+    },
     "codealive-ai/ai-driven-development": {
       "repositoryId": 1135957152,
       "headSha": "00d52acf0368db9b4bd3e72f1944797fc0d99538",
       "reason": "ERR_NOT_ANTIGRAVITY_PLUGIN",
       "checkedAt": "2026-11-24T22:45:24.252Z",
       "retryAfter": "2026-12-01T22:45:24.252Z"
+    },
+    "codebyjj/kavel-prompt-workbench": {
+      "repositoryId": 1494903789,
+      "headSha": "9d32b947349035ef5f2856b1be6f2f31ce0d0b32",
+      "pushedAt": "2026-12-13T10:40:30Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "codemeall/agent-fleet": {
       "repositoryId": 1396369203,
@@ -640,10 +910,16 @@
     },
     "compnew2006/spec-kit-antigravity-skills": {
       "repositoryId": 1140970663,
-      "headSha": "1650ad1dc3d4b394388aefafd6c7556eaa8824d1",
+      "headSha": "f32f28e7d8dc02d693f949e2dbe3d4ad3fc18db0",
+      "pushedAt": "2026-12-12T07:23:42Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "comprono/antigravity-2-codex-plugin": {
       "repositoryId": 1255420276,
@@ -651,6 +927,19 @@
       "reason": "ERR_NOT_ANTIGRAVITY_PLUGIN",
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
+    },
+    "confeden/antigravity": {
+      "repositoryId": 1153032100,
+      "headSha": "6b211f7355d3372b8ca9549bb1399b1daa0ab8f1",
+      "pushedAt": "2026-12-15T18:09:56Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "costrict-plugins-repo/sickn33-antigravity-awesome-skills-antigravity-awesome-skills": {
       "repositoryId": 1270131696,
@@ -1016,6 +1305,19 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "countzero-ono/neuromancer": {
+      "repositoryId": 1320027137,
+      "headSha": "5833da6c4dccc9afdf0c611ec883a64cfe71a8d7",
+      "pushedAt": "2026-12-02T16:13:42Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
+    },
     "ctxthuta/cortexops": {
       "repositoryId": 1451161896,
       "headSha": "846253ea0d2f6a4d9f7316c1630f35faf1f4e601",
@@ -1032,10 +1334,29 @@
     },
     "czg86389-hub/acp-ant": {
       "repositoryId": 1449200797,
-      "headSha": "b6e6427e29d8136cfd028900112328fbf53ddfe5",
+      "headSha": "c8959d1977d48de972d11e05925bf93a0d1e39b0",
+      "pushedAt": "2026-11-27T14:09:16Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-22T08:49:15.384Z",
+      "retryAfter": "2026-12-22T08:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "dalroot/antigravity-cleaner": {
+      "repositoryId": 1116853782,
+      "headSha": "d544d2a0e04fd8c405f07b501e9b51dde7f967e7",
+      "pushedAt": "2026-12-14T23:19:09Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "danh-dev/agentdek-releases": {
       "repositoryId": 1427850908,
@@ -1064,6 +1385,19 @@
       "reason": "ERR_NOT_ANTIGRAVITY_PLUGIN",
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
+    },
+    "dataojitori/horon": {
+      "repositoryId": 1280301451,
+      "headSha": "99ae275e37b17977368e70a02809823c1fa4ca0e",
+      "pushedAt": "2026-12-15T16:04:49Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "datarobot-oss/datarobot-agent-skills": {
       "repositoryId": 1116036816,
@@ -1149,6 +1483,19 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "dismasted-826/agy-projects-plugin-manager": {
+      "repositoryId": 1481576961,
+      "headSha": "71a2799fd88c472532e5eb6951a000692e5a62b4",
+      "pushedAt": "2026-12-06T05:08:18Z",
+      "reason": "ERR_UNBUNDLED_NPM_DEPS",
+      "policyClass": "fixable_packaging",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T08:49:15.384Z",
+      "retryAfter": "2026-12-17T08:49:15.384Z",
+      "validatorVersion": 3
+    },
     "dmitry-ai/antigravity-addons": {
       "repositoryId": 1437212301,
       "headSha": "9143a09bf4e6a12662d54191265a49b863b50303",
@@ -1200,10 +1547,16 @@
     },
     "draculabo/antigravitymanager": {
       "repositoryId": 1106615912,
-      "headSha": "a286966c6d98e7296303f6f2efab14d2dff3390d",
+      "headSha": "b9c5347f95b7120f3540244e6635cf841de276e0",
+      "pushedAt": "2026-12-16T02:07:59Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "dragonked2/alphacode": {
       "repositoryId": 1353408336,
@@ -1247,6 +1600,32 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "edison-land/paragravity": {
+      "repositoryId": 1381229689,
+      "headSha": "d553e1815587c636ac9dae1bbf3ae274ea49b0ea",
+      "pushedAt": "2026-09-28T02:57:44Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-22T08:49:15.384Z",
+      "retryAfter": "2026-12-22T08:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "edmondxie779/antigravity-status-capsule": {
+      "repositoryId": 0,
+      "headSha": null,
+      "pushedAt": null,
+      "reason": "ERR_REPO_INELIGIBLE",
+      "policyClass": "terminal",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2027-01-15T08:49:15.384Z",
+      "retryAfter": "2027-01-15T08:49:15.384Z",
+      "validatorVersion": 3
+    },
     "efsalvarenga/artifice": {
       "repositoryId": 1441712602,
       "headSha": "be075d1523d1726275a97e8f58b529ecebaf412c",
@@ -1289,12 +1668,38 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "emreturkmencom/antigravity-telegram-suite": {
+      "repositoryId": 1216335416,
+      "headSha": "877538318f14775fe2ea2dec7f613f3cd77fc727",
+      "pushedAt": "2026-12-14T20:39:37Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "en-nagakiro/agy-token-analytics": {
       "repositoryId": 1469699266,
       "headSha": "3878a83b105754d063a134dec127a360d7ad451f",
       "reason": "ERR_UNBUNDLED_NPM_DEPS",
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
+    },
+    "enderfga/claw-orchestrator": {
+      "repositoryId": 1146091496,
+      "headSha": "29267f64fd06f6bbb05229ace868134041276986",
+      "pushedAt": "2026-12-15T03:19:07Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "engineerabdullahbinzafar/antigravity-robotics-plugin": {
       "repositoryId": 1438472301,
@@ -1324,12 +1729,31 @@
       "checkedAt": "2026-11-24T22:45:24.252Z",
       "retryAfter": "2026-12-01T22:45:24.252Z"
     },
+    "enzoo404/gravitybox": {
+      "repositoryId": 1447182962,
+      "headSha": "5adc65f59b1e973f868aaa9d8ac3c1a87a47e2ae",
+      "pushedAt": "2026-12-16T08:26:20Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "ericsk/agy-gcp-companion": {
       "repositoryId": 1457347184,
       "headSha": "0106dd85e2fe8c516bf64ea4a0a478584c7df7d6",
+      "pushedAt": "2026-12-08T11:06:19Z",
       "reason": "ERR_UNBUILT_SOURCE_ARCHIVE",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "fixable_packaging",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-18T04:01:15.384Z",
+      "retryAfter": "2026-12-18T04:01:15.384Z",
+      "validatorVersion": 3
     },
     "eshanized/syswright": {
       "repositoryId": 1469040122,
@@ -1359,6 +1783,32 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "eust-w/open-robotics-plugin": {
+      "repositoryId": 1472138919,
+      "headSha": "64bcd9fbef88ff1136dba822cb0c8dc0ba98c04e",
+      "pushedAt": "2026-12-06T22:24:19Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "eveningstudy/verre": {
+      "repositoryId": 1468587428,
+      "headSha": "3245f8fea6781fd8d7920aa2e51dc846266db472",
+      "pushedAt": "2026-12-16T03:00:12Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "evsdelat/antigravity-plugin-manager": {
       "repositoryId": 1413772095,
       "headSha": "68ead388627d3902b205d49deca8a6944db6c568",
@@ -1376,9 +1826,41 @@
     "falconchen/antigravity-conversation-renamer-mcp": {
       "repositoryId": 1468327071,
       "headSha": "2ad75c4e3c18bc122a940292da048b33954bf3d7",
+      "pushedAt": "2026-11-23T06:26:27Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-22T08:49:15.384Z",
+      "retryAfter": "2026-12-22T08:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "fanch-hui/agy-lab": {
+      "repositoryId": 1472852514,
+      "headSha": "51a223d7dd462836e1abb22076ed64b850d19442",
+      "pushedAt": "2026-12-15T12:29:38Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "fanch-hui/codex-bridge": {
+      "repositoryId": 1341958316,
+      "headSha": "972c0fca82460260da721da91f7704ffc0c7122f",
+      "pushedAt": "2026-12-12T01:42:56Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "felipecabargas/gambit": {
       "repositoryId": 1212328821,
@@ -1390,9 +1872,15 @@
     "fikrilal/agy-auth": {
       "repositoryId": 1427664659,
       "headSha": "c3aefae1ca1deee060100e4c369f7f09d261c74a",
+      "pushedAt": "2026-11-23T06:41:13Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-22T08:49:15.384Z",
+      "retryAfter": "2026-12-22T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "filipgutica/filip-stack": {
       "repositoryId": 1205223951,
@@ -1407,6 +1895,32 @@
       "reason": "ERR_MISSING_PLUGIN_JSON",
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
+    },
+    "fliclabs/mcpmails-mcp": {
+      "repositoryId": 1492636342,
+      "headSha": "919b583ea2d2627626677677ed65168f5179057a",
+      "pushedAt": "2026-12-14T01:38:25Z",
+      "reason": "ERR_FOREIGN_HOST_CLAUDE",
+      "policyClass": "default",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T20:49:15.384Z",
+      "retryAfter": "2026-12-19T20:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "fliclabs/tellscreen-mcp": {
+      "repositoryId": 1494076425,
+      "headSha": "23c061057954a70328ab8dff3f1624302e6c7a92",
+      "pushedAt": "2026-12-12T15:51:28Z",
+      "reason": "ERR_FOREIGN_HOST_CLAUDE",
+      "policyClass": "default",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T20:49:15.384Z",
+      "retryAfter": "2026-12-19T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "fmedery/antigravity-plugin-flight-recorder": {
       "repositoryId": 1469183063,
@@ -1431,10 +1945,42 @@
     },
     "franksde/agy-hud": {
       "repositoryId": 1244130987,
-      "headSha": "5c7f29057ffa3c76acd2232c87003abfe4a2fc3f",
+      "headSha": "446b2807cc42682b4457a034ba958f240391f23d",
+      "pushedAt": "2026-12-16T05:36:02Z",
       "reason": "ERR_NOT_ANTIGRAVITY_PLUGIN",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "foreign_ecosystem",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2027-01-02T20:49:15.384Z",
+      "retryAfter": "2027-01-02T20:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "futureppo/antigravity_bypass": {
+      "repositoryId": 1182214764,
+      "headSha": "8565a790eff3dba162c4491e1f9044e50e7a7fab",
+      "pushedAt": "2026-11-28T17:08:13Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "gabrielcabrera/agy-hud": {
+      "repositoryId": 1463506760,
+      "headSha": "d38cff2fabbf0ebb6b2e83237659a218cd62782f",
+      "pushedAt": "2026-11-30T12:24:07Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "gagaismo/orca-stack": {
       "repositoryId": 1404340094,
@@ -1450,12 +1996,77 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "gdfsdjj145/awesome-game-skill": {
+      "repositoryId": 1433831262,
+      "headSha": "1b512fc9a81caddbcdc1503815a174192f35f525",
+      "pushedAt": "2026-12-16T04:58:27Z",
+      "reason": "ERR_FOREIGN_HOST_CLAUDE",
+      "policyClass": "default",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T20:49:15.384Z",
+      "retryAfter": "2026-12-19T20:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "gemini-cli-extensions/conductor": {
+      "repositoryId": 1117942206,
+      "headSha": "7a5c560a4fdf5297be58594cc37527eb12790272",
+      "pushedAt": "2026-09-01T22:58:24Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-28T08:49:15.384Z",
+      "retryAfter": "2026-12-28T08:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "gemini-cli-extensions/sre": {
+      "repositoryId": 1211583743,
+      "headSha": "19c73ef4019f26e70c1bfc47f289dd1f23269311",
+      "pushedAt": "2026-12-15T16:08:56Z",
+      "reason": "ERR_REPO_INELIGIBLE",
+      "policyClass": "terminal",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-31T08:49:15.384Z",
+      "retryAfter": "2026-12-31T08:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "gerdr-dev/gerdr": {
+      "repositoryId": 1437855181,
+      "headSha": "c5040a015a58d03d9414febfff7e0a700220cfd6",
+      "pushedAt": "2026-12-14T06:54:53Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "gewenyu99/heyclyde": {
       "repositoryId": 1459572575,
       "headSha": "ede3cc4304ca3ceb5cb9249122b133304851a967",
       "reason": "ERR_MISSING_PLUGIN_JSON",
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
+    },
+    "ghsaimo/antigravity-mobile": {
+      "repositoryId": 1362777529,
+      "headSha": "92f8e6e056f9f6ce2156dfcdbc5b855445d6774f",
+      "pushedAt": "2026-12-16T08:08:51Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "giabaohuynhasu/antigravity-claude-plugin": {
       "repositoryId": 1354542098,
@@ -1471,6 +2082,71 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "gjellerup1857/antigravity-agent-dock": {
+      "repositoryId": 1480133335,
+      "headSha": "8360cf116df95362412b0052f1417f8a93eff1ea",
+      "pushedAt": "2026-12-13T05:08:09Z",
+      "reason": "ERR_UNBUNDLED_NPM_DEPS",
+      "policyClass": "fixable_packaging",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-16T20:49:15.384Z",
+      "retryAfter": "2026-12-16T20:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "gjellerup1857/antigravity-context-dock": {
+      "repositoryId": 1480405146,
+      "headSha": "3573ca6c36b0b2eec0ffc25abe2a0bdd633eeddb",
+      "pushedAt": "2026-12-13T05:08:03Z",
+      "reason": "ERR_UNBUNDLED_NPM_DEPS",
+      "policyClass": "fixable_packaging",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-16T20:49:15.384Z",
+      "retryAfter": "2026-12-16T20:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "gjellerup1857/antigravity-mcp-dock": {
+      "repositoryId": 1480133485,
+      "headSha": "62cf0586935709582cfb0f4148adbe7e57f06d27",
+      "pushedAt": "2026-12-13T05:08:07Z",
+      "reason": "ERR_UNBUNDLED_NPM_DEPS",
+      "policyClass": "fixable_packaging",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-16T20:49:15.384Z",
+      "retryAfter": "2026-12-16T20:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "gjellerup1857/antigravity-ora": {
+      "repositoryId": 1490894386,
+      "headSha": "e9c3fd9853d465aecdf597d1a4b5742fd55a57d2",
+      "pushedAt": "2026-12-13T05:08:01Z",
+      "reason": "ERR_UNBUNDLED_NPM_DEPS",
+      "policyClass": "fixable_packaging",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-16T20:49:15.384Z",
+      "retryAfter": "2026-12-16T20:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "gjellerup1857/antigravity-skill-dock": {
+      "repositoryId": 1478007437,
+      "headSha": "9ad92082f2dbbc264fcb6e850bb970e937ecfebb",
+      "pushedAt": "2026-12-13T05:08:05Z",
+      "reason": "ERR_UNBUNDLED_NPM_DEPS",
+      "policyClass": "fixable_packaging",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-16T20:49:15.384Z",
+      "retryAfter": "2026-12-16T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "godwit-email/plugin-antigravity": {
       "repositoryId": 1448976092,
       "headSha": "501c2d37df1993992ac88964512681d71e8e23d4",
@@ -1480,17 +2156,94 @@
     },
     "google-antigravity/antigravity-cli": {
       "repositoryId": 1237979735,
-      "headSha": "bb5c8da497ef2eb2e2b98e6a092baed90c567938",
+      "headSha": "d7df0f306eff8b0762b8ff28146e457570b564e8",
+      "pushedAt": "2026-12-16T06:48:48Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "google-antigravity/antigravity-sdk-python": {
       "repositoryId": 1225005463,
       "headSha": "d82b5a3199c5ab367a8467258a8a385829a405b9",
+      "pushedAt": "2026-11-19T15:43:05Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-22T08:49:15.384Z",
+      "retryAfter": "2026-12-22T08:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "google-gemini/gemini-skills": {
+      "repositoryId": 1151113612,
+      "headSha": "c53e38d4c8bbe2e0b09985a453f5bf79eb405381",
+      "pushedAt": "2026-12-16T03:50:11Z",
+      "reason": "ERR_FOREIGN_HOST_CLAUDE",
+      "policyClass": "default",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T20:49:15.384Z",
+      "retryAfter": "2026-12-19T20:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "google-labs-code/stitch-skills": {
+      "repositoryId": 0,
+      "headSha": null,
+      "pushedAt": null,
+      "reason": "ERR_REPO_INELIGIBLE",
+      "policyClass": "terminal",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2027-01-15T08:49:15.384Z",
+      "retryAfter": "2027-01-15T08:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "googlechrome/modern-web-guidance": {
+      "repositoryId": 1189825116,
+      "headSha": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "pushedAt": "2026-12-14T14:55:30Z",
+      "reason": "ERR_FOREIGN_HOST_CLAUDE",
+      "policyClass": "default",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T20:49:15.384Z",
+      "retryAfter": "2026-12-19T20:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "googlecloudplatform/bigquery-data-analytics-plugin": {
+      "repositoryId": 0,
+      "headSha": null,
+      "pushedAt": null,
+      "reason": "ERR_REPO_INELIGIBLE",
+      "policyClass": "terminal",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2027-01-15T08:49:15.384Z",
+      "retryAfter": "2027-01-15T08:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "googlecloudplatform/knowledge-compiler": {
+      "repositoryId": 0,
+      "headSha": null,
+      "pushedAt": null,
+      "reason": "ERR_REPO_INELIGIBLE",
+      "policyClass": "terminal",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2027-01-15T08:49:15.384Z",
+      "retryAfter": "2027-01-15T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "gregor-dietrich/agent-kit": {
       "repositoryId": 1428157268,
@@ -1520,6 +2273,19 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "healthvietnam/healthvietnam.com": {
+      "repositoryId": 1495811144,
+      "headSha": "cb384e8cb3a7a889f04489cb3bb5f943768b107b",
+      "pushedAt": "2026-12-14T12:59:07Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "hebertsb/diagramas-uml-ea": {
       "repositoryId": 1461915059,
       "headSha": "32932c09b4c57bacbac17fe92768989fcef37ee8",
@@ -1541,6 +2307,32 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "heygen-com/hyperframes": {
+      "repositoryId": 1177402105,
+      "headSha": "3eaf9df9fe76660a16ca1715b683817d8ee8c83e",
+      "pushedAt": "2026-12-16T09:04:17Z",
+      "reason": "ERR_TAR_SYMLINK_FORBIDDEN",
+      "policyClass": "fixable_packaging",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-16T20:49:15.384Z",
+      "retryAfter": "2026-12-16T20:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "hippo0913/agy-multi-session-kit": {
+      "repositoryId": 1489362661,
+      "headSha": "87ceafce9d8ec4368821575179ba5cfe3dbfee3e",
+      "pushedAt": "2026-12-10T10:05:22Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "hjgyuhuk/kimi-rtk-hooks": {
       "repositoryId": 1469910668,
       "headSha": "b3e879a83235b991b84b2e83e546fa0b8ddf2192",
@@ -1548,12 +2340,38 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "hongqi7/anti-claude": {
+      "repositoryId": 1459571299,
+      "headSha": "6c9850931dfeed554ef573b34415ec14f251116b",
+      "pushedAt": "2026-12-15T13:05:00Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "hridayvayanta/unslop-studio": {
       "repositoryId": 1463060463,
       "headSha": "1a4b3a39bb3a5d86160f26f49cf599d4649645b5",
       "reason": "ERR_TAR_SYMLINK_FORBIDDEN",
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
+    },
+    "huytieu/cog-second-brain": {
+      "repositoryId": 1076571787,
+      "headSha": "793b3268c8c9f8bf7bdd5f06e31465c48c5fe8f3",
+      "pushedAt": "2026-12-16T09:04:33Z",
+      "reason": "ERR_FOREIGN_HOST_CLAUDE",
+      "policyClass": "default",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T20:49:15.384Z",
+      "retryAfter": "2026-12-19T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "hyphae-to/hyp": {
       "repositoryId": 1469849718,
@@ -1590,6 +2408,19 @@
       "checkedAt": "2026-11-24T22:45:24.252Z",
       "retryAfter": "2026-12-01T22:45:24.252Z"
     },
+    "ichikuruma22-star/agent-hub": {
+      "repositoryId": 1472760710,
+      "headSha": "e4641a44d8735b02f50f91cc266264823613a794",
+      "pushedAt": "2026-12-15T03:33:02Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "icywhite22/antigravity-qqbot-plugin": {
       "repositoryId": 1460175352,
       "headSha": "f0da5605d7585c5e7a62aae137a1f4929a65ba74",
@@ -1610,6 +2441,19 @@
       "reason": "ERR_NOT_ANTIGRAVITY_PLUGIN",
       "checkedAt": "2026-11-24T22:45:24.252Z",
       "retryAfter": "2026-12-01T22:45:24.252Z"
+    },
+    "imbawallet/agent-mcp": {
+      "repositoryId": 1353295212,
+      "headSha": "b0ec56fedb0ab2f1bd1728df3dedc4b7504dd512",
+      "pushedAt": "2026-12-14T16:27:04Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "ind4x/ai-agent-skills": {
       "repositoryId": 1455144639,
@@ -1758,6 +2602,19 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "jinghaozhao/podcast-to-notion-skill": {
+      "repositoryId": 1486520027,
+      "headSha": "b86ee2de16a647cecd1efe2466100f0258a9824b",
+      "pushedAt": "2026-12-14T06:26:21Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "jinseo-jang/antigravity-plugin-cc": {
       "repositoryId": 1297520775,
       "headSha": "8981a7a062ef594796494e7a3d7c2653e07cdf2b",
@@ -1765,12 +2622,31 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "jlcodes99/cockpit-tools": {
+      "repositoryId": 1135492298,
+      "headSha": "d28f49ecc2b7bcc1d876129cc91e0962b2906c79",
+      "pushedAt": "2026-12-16T08:08:47Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "jlcodes99/vscode-antigravity-cockpit": {
       "repositoryId": 1112002090,
       "headSha": "14d40df3771d399a0596221351852bcc721b423a",
+      "pushedAt": "2026-11-12T08:56:56Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-28T08:49:15.384Z",
+      "retryAfter": "2026-12-28T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "joexk1/joebro-plugins": {
       "repositoryId": 1444217020,
@@ -1866,9 +2742,15 @@
     "keli-wen/agy-staff": {
       "repositoryId": 1338600136,
       "headSha": "50090900874d9f0cb11dd2d82c1f374c20656541",
-      "reason": "ERR_NOT_ANTIGRAVITY_PLUGIN",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "pushedAt": "2026-12-03T15:53:49Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "kevin-sarria/antigravity-plugin-cc": {
       "repositoryId": 1414816130,
@@ -1940,6 +2822,19 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "l1m80/porta": {
+      "repositoryId": 1177729136,
+      "headSha": "4710da5d363cd323ed460a452cf030135d3bcb3b",
+      "pushedAt": "2026-12-03T08:07:10Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
+    },
     "laorentou666/cpa-plugin-antigravity-verify": {
       "repositoryId": 1465478246,
       "headSha": "6714e47726419be0b8ce4ef3e616c4662bb189b9",
@@ -1947,12 +2842,38 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "lbc9168/antigravity-codex-worker": {
+      "repositoryId": 1467518909,
+      "headSha": "9b8b8bc3f78bf2f0a98caeb2170418c13429c1f3",
+      "pushedAt": "2026-12-13T06:02:52Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "lbds137/seyag": {
       "repositoryId": 1387008871,
       "headSha": "a457eca36186e9b5a86e60f21152f25858ace1c9",
       "reason": "ERR_TAR_SYMLINK_FORBIDDEN",
       "checkedAt": "2026-11-24T22:45:24.252Z",
       "retryAfter": "2026-12-01T22:45:24.252Z"
+    },
+    "lbjlaq/antigravity-manager": {
+      "repositoryId": 1104535633,
+      "headSha": "28c64889a4a606b47b075f38a70a4d26f8a9a0fa",
+      "pushedAt": "2026-12-16T07:37:19Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "ldxm666/antigravity-third-party-model-plugin": {
       "repositoryId": 1456450581,
@@ -2017,6 +2938,32 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "logbrewco/observability": {
+      "repositoryId": 1434346491,
+      "headSha": "ec8d0c4ee3c17f2eafde0ed13786396d8ea77d2e",
+      "pushedAt": "2026-12-16T08:55:49Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "loginov-kirill/antigravity-remote": {
+      "repositoryId": 1485505504,
+      "headSha": "9020ad064aceecb58b5a47966fb739057918c49b",
+      "pushedAt": "2026-12-15T04:53:54Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "longkum/trending-agent-skills": {
       "repositoryId": 1429192866,
       "headSha": "2fb4161c1a73b8356eb035214a9a5799557a0069",
@@ -2051,6 +2998,19 @@
       "reason": "ERR_MISSING_PLUGIN_JSON",
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
+    },
+    "loysger/antigravity": {
+      "repositoryId": 1361320809,
+      "headSha": "152514e598c5e9ead24f98a022c96fd98237a9e0",
+      "pushedAt": "2026-12-09T21:37:52Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "lucasdifranco/comanda": {
       "repositoryId": 1470602212,
@@ -2118,9 +3078,28 @@
     "marcosnahuel/antigravity-plugin-cc": {
       "repositoryId": 1247922975,
       "headSha": "3227b4fc1e7198644d9bd8bbd61779dc2605844a",
-      "reason": "ERR_NOT_ANTIGRAVITY_PLUGIN",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "pushedAt": "2026-10-11T12:25:16Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-22T08:49:15.384Z",
+      "retryAfter": "2026-12-22T08:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "markfulton/claude-antigravity-agents": {
+      "repositoryId": 1292197111,
+      "headSha": "f1911e45ea7a22b3c3569b2064472e19bf22f4d1",
+      "pushedAt": "2026-07-27T17:04:40Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-28T08:49:15.384Z",
+      "retryAfter": "2026-12-28T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "marshung24/ai-agent-skills": {
       "repositoryId": 1212677269,
@@ -2157,6 +3136,19 @@
       "checkedAt": "2026-11-24T22:45:24.252Z",
       "retryAfter": "2026-12-01T22:45:24.252Z"
     },
+    "mearlhq/mearl": {
+      "repositoryId": 1443770786,
+      "headSha": "a788e679a80002ea16cf71b54657c307121f1334",
+      "pushedAt": "2026-12-16T07:06:57Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "meetopenbot/plugin-antigravity": {
       "repositoryId": 1266628486,
       "headSha": "570f9ae054bb132c45e39a683d70f7eb3f9f055a",
@@ -2185,12 +3177,44 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "mikessslxxx/anti-power": {
+      "repositoryId": 1133426750,
+      "headSha": "71ab4c9cec15289af6dd3cbf376a30f6ade688b6",
+      "pushedAt": "2026-12-15T10:10:40Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "mimicte/antigravity-zh-cn": {
       "repositoryId": 1322582014,
       "headSha": "fd59274d939fbe3592c9c00344eceeff1cc84e31",
+      "pushedAt": "2026-10-08T14:21:56Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-28T08:49:15.384Z",
+      "retryAfter": "2026-12-28T08:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "minglink/antigravity-jailbreak": {
+      "repositoryId": 1479389151,
+      "headSha": "e3b5a7e311bb0a059dc5d9737c4bb4f9f39a0854",
+      "pushedAt": "2026-12-15T20:43:01Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "mistertelecom/zerith": {
       "repositoryId": 1459996986,
@@ -2212,6 +3236,19 @@
       "reason": "ERR_MISSING_PLUGIN_JSON",
       "checkedAt": "2026-11-24T22:45:24.252Z",
       "retryAfter": "2026-12-01T22:45:24.252Z"
+    },
+    "mmnaderi/antigravity-rtl": {
+      "repositoryId": 1279966845,
+      "headSha": "5de323a2dbed434dba74d342796b8743a3be5aa6",
+      "pushedAt": "2026-12-01T04:54:42Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "mohan-the-octocat/antigravity-asana-plugin": {
       "repositoryId": 1355767449,
@@ -2258,9 +3295,15 @@
     "mustafaakben/antigravity-inline-editor": {
       "repositoryId": 1447070261,
       "headSha": "a0e9960981412a1088ec2fdae767ec8c696ad748",
+      "pushedAt": "2026-11-25T02:47:29Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-22T08:49:15.384Z",
+      "retryAfter": "2026-12-22T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "n0painnobrioche/pascal-plugin-antigravity": {
       "repositoryId": 1470940327,
@@ -2271,10 +3314,16 @@
     },
     "n2ns/antigravity-panel": {
       "repositoryId": 1113373470,
-      "headSha": "5caad5a634c053abce5da3eaacf24c0bf8270d74",
+      "headSha": "ceb6f35ae70e29ffe9dd5df8bacc3c9274087ca9",
+      "pushedAt": "2026-12-09T09:33:35Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "nachei20/antigravity-plugin-cc": {
       "repositoryId": 1363335054,
@@ -2317,6 +3366,19 @@
       "reason": "ERR_MISSING_PLUGIN_JSON",
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
+    },
+    "neerazz/hermes-antigravity-oauth": {
+      "repositoryId": 1391932078,
+      "headSha": "7ff63e4a64ee7ca6f1f630e22f5ec9dac91f073a",
+      "pushedAt": "2026-12-08T08:01:39Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "neocognitus70/portfolio-prompts": {
       "repositoryId": 1266597046,
@@ -2423,6 +3485,19 @@
       "checkedAt": "2026-11-24T22:45:24.252Z",
       "retryAfter": "2026-12-01T22:45:24.252Z"
     },
+    "nkjdslcvanv/antigravity-codex-theme": {
+      "repositoryId": 1461133538,
+      "headSha": "f22ceb081c31f4528475ebd8c93d69445c80e635",
+      "pushedAt": "2026-12-16T03:30:50Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "nodecode-ai/nodecode-antigravity-auth-plugin": {
       "repositoryId": 1153031088,
       "headSha": "06985051a2bfb093955d56fe3ec289ecb5615322",
@@ -2436,6 +3511,19 @@
       "reason": "ERR_UNBUNDLED_NPM_DEPS",
       "checkedAt": "2026-11-24T22:45:24.252Z",
       "retryAfter": "2026-12-01T22:45:24.252Z"
+    },
+    "noefabris/opencode-antigravity-auth": {
+      "repositoryId": 1113403973,
+      "headSha": "05e600ad6c780a429e7c23d2b0202d2e81e8ff7f",
+      "pushedAt": "2026-11-13T21:54:53Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-22T08:49:15.384Z",
+      "retryAfter": "2026-12-22T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "nuchareviews-beep/bb-plugin-antigravity-acp": {
       "repositoryId": 1342866289,
@@ -2556,6 +3644,19 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "phnx-labs/rush-mcp": {
+      "repositoryId": 1444968772,
+      "headSha": "89906adf7f78e59d3d7b7ffaf8b3a93e6998ca1d",
+      "pushedAt": "2026-12-16T05:51:54Z",
+      "reason": "ERR_NOT_ANTIGRAVITY_PLUGIN",
+      "policyClass": "foreign_ecosystem",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-23T08:49:15.384Z",
+      "retryAfter": "2026-12-23T08:49:15.384Z",
+      "validatorVersion": 3
+    },
     "pohunekd/plugin-antigravity": {
       "repositoryId": 1469938026,
       "headSha": "74d4e071b6958f7b0eefad87882e7c0aaeba507e",
@@ -2583,6 +3684,19 @@
       "reason": "ERR_NOT_ANTIGRAVITY_PLUGIN",
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
+    },
+    "priaansh-gupta/beast-search": {
+      "repositoryId": 1488611792,
+      "headSha": "ce38e5ba5ade4e46df2ea98f6ede4b92da47c1c7",
+      "pushedAt": "2026-12-16T02:24:45Z",
+      "reason": "ERR_FOREIGN_HOST_CLAUDE",
+      "policyClass": "default",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T20:49:15.384Z",
+      "retryAfter": "2026-12-19T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "pseudoming/remora-antigravity-plugin": {
       "repositoryId": 1257004956,
@@ -2614,10 +3728,29 @@
     },
     "qnix-dev/eligibility-antigravity-patcher": {
       "repositoryId": 1271110780,
-      "headSha": "90498f50353d414232f593dffe88899bc80b6312",
+      "headSha": "b3b5c6b3cf0b7e2d7e5ffb086e81a1f900cfc2fa",
+      "pushedAt": "2026-12-14T12:27:33Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "qqxpee/antigravity2-cn": {
+      "repositoryId": 1253114461,
+      "headSha": "cd8bd4b12d098fee5ed600b85cb49cccd59fe927",
+      "pushedAt": "2026-12-14T02:13:05Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "rafaelp/agentic-whatsapp": {
       "repositoryId": 1452191513,
@@ -2724,6 +3857,32 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "robbin/paseo-antigravity": {
+      "repositoryId": 1469113688,
+      "headSha": "16cc58480593493547522c8af13de9bd3d2079f9",
+      "pushedAt": "2026-12-15T15:03:29Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "robbin/wanda": {
+      "repositoryId": 1481736781,
+      "headSha": "0106336918e995607d4160ed4db079eabbfca47a",
+      "pushedAt": "2026-12-16T07:52:26Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "roedyrustam/dev-flow-timer": {
       "repositoryId": 1429142191,
       "headSha": "809ee0d9a9bc109350d675eef05b42d3b0459d8e",
@@ -2734,9 +3893,15 @@
     "rominirani/antigravity-skills": {
       "repositoryId": 1134163445,
       "headSha": "731acca5d1aa8b0855549e1cb53bc3f84aa05e0d",
+      "pushedAt": "2026-06-27T10:46:39Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2027-01-09T08:49:15.384Z",
+      "retryAfter": "2027-01-09T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "ronnie3697/bcalinsights": {
       "repositoryId": 1349356021,
@@ -2747,10 +3912,16 @@
     },
     "roundpilot/superpowers-antigravity": {
       "repositoryId": 1266014461,
-      "headSha": "9063475102ea295de9ba3f94ed3ad4e3daae2dc5",
+      "headSha": "a37e78fd9cd0393084d8d106e4886d587aca9506",
+      "pushedAt": "2026-12-14T10:01:03Z",
       "reason": "ERR_RULES_PATH_EXFILTRATION",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "security_limit",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2027-01-15T08:49:15.384Z",
+      "retryAfter": "2027-01-15T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "rove24/antigravity2-cn-newicos": {
       "repositoryId": 1368713917,
@@ -2874,9 +4045,15 @@
     "shubzkothekar/antigravity-acp": {
       "repositoryId": 1283375853,
       "headSha": "d10aa13c932236ef241863f2c8b3afdda2a2be12",
+      "pushedAt": "2026-09-27T12:37:59Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-28T08:49:15.384Z",
+      "retryAfter": "2026-12-28T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "shushila-rai/agy-cli-antigravity-project": {
       "repositoryId": 1272395038,
@@ -2894,10 +4071,16 @@
     },
     "silas-02/antigravity-desktop-cn": {
       "repositoryId": 1277882963,
-      "headSha": "0a245dc174a12a4af997912feeee34a2f587f4bf",
+      "headSha": "dde84da332653247d422949c9cf41eb239fb9dd0",
+      "pushedAt": "2026-12-12T13:46:56Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "simon-github-code/ratchet": {
       "repositoryId": 1448944275,
@@ -2913,12 +4096,31 @@
       "checkedAt": "2026-11-24T22:45:24.252Z",
       "retryAfter": "2026-12-01T22:45:24.252Z"
     },
+    "simota/agent-skills": {
+      "repositoryId": 1129421725,
+      "headSha": "80dade02b5dcdd3874cf45b5ae571a8d9b1a0730",
+      "pushedAt": "2026-12-09T18:10:36Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "simplybychris/antigravity-plugin-cc": {
       "repositoryId": 1248329277,
       "headSha": "1f88eebebc13001201a0034a354a02e4e7de9444",
-      "reason": "ERR_NOT_ANTIGRAVITY_PLUGIN",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "pushedAt": "2026-11-06T01:34:51Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-22T08:49:15.384Z",
+      "retryAfter": "2026-12-22T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "skyhook-io/skyhook-skills": {
       "repositoryId": 1269302974,
@@ -2933,6 +4135,19 @@
       "reason": "ERR_MISSING_PLUGIN_JSON",
       "checkedAt": "2026-11-24T22:45:24.252Z",
       "retryAfter": "2026-12-01T22:45:24.252Z"
+    },
+    "slkiser/opencode-quota": {
+      "repositoryId": 1140158649,
+      "headSha": "72b2171d6cc784dfd42568fd6dc1b026e4ac5194",
+      "pushedAt": "2026-12-16T00:12:46Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "smartworldarafath/rea_skill": {
       "repositoryId": 1434569738,
@@ -2972,9 +4187,41 @@
     "sshahzaiib/agy-bridge": {
       "repositoryId": 1266219046,
       "headSha": "595e4c32fa0a11cc5051f3814f68f2b3184e2e0b",
+      "pushedAt": "2026-11-22T10:31:16Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-22T08:49:15.384Z",
+      "retryAfter": "2026-12-22T08:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "staaaying/ag-vario": {
+      "repositoryId": 1470359305,
+      "headSha": "f3f01d0760c7ae8faf7d6a24c1eaa683f820c206",
+      "pushedAt": "2026-12-13T07:43:18Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "stalker457/antigravity-tavern-plugin": {
+      "repositoryId": 1486705545,
+      "headSha": "29505a71e6420e7a6310401044d5341173b7d9c4",
+      "pushedAt": "2026-12-16T05:43:58Z",
+      "reason": "ERR_UNBUILT_SOURCE_ARCHIVE",
+      "policyClass": "fixable_packaging",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-16T20:49:15.384Z",
+      "retryAfter": "2026-12-16T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "stankela16/agymg": {
       "repositoryId": 1450633275,
@@ -3018,6 +4265,19 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "swswordholy-tech/agentschat": {
+      "repositoryId": 1197290805,
+      "headSha": "50e5882859c402ea690ebfa061a4c9c397815298",
+      "pushedAt": "2026-12-15T15:37:14Z",
+      "reason": "ERR_FOREIGN_HOST_OTHER",
+      "policyClass": "default",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T20:49:15.384Z",
+      "retryAfter": "2026-12-19T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "swtmaxx/astrbot_plugin_antigravity_draw": {
       "repositoryId": 1338433785,
       "headSha": "eb89bd537c48d4dbd70e247e0b17b41c9e7a66d7",
@@ -3038,6 +4298,19 @@
       "reason": "ERR_TAR_SYMLINK_FORBIDDEN",
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
+    },
+    "system1970/opencode-antigravity-acp": {
+      "repositoryId": 1464656439,
+      "headSha": "cb3c913ae7c536f0ccf944b7e2a5dd484d092d77",
+      "pushedAt": "2026-12-07T12:34:23Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "tamnguyendinh/cheapapp-auto-switcher-releases": {
       "repositoryId": 1457331093,
@@ -3125,10 +4398,16 @@
     },
     "thesmallhancat/flow2api": {
       "repositoryId": 1103002213,
-      "headSha": "c557d1756ccea74ee27842a4ad4da2b110b44284",
+      "headSha": "b9133d5cfc8854780e1e11711848cac80a783802",
+      "pushedAt": "2026-12-15T02:16:43Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "threeicream/cpa-antigravity-anti-truncation-plugin": {
       "repositoryId": 1351312717,
@@ -3158,6 +4437,19 @@
       "checkedAt": "2026-11-24T22:45:24.252Z",
       "retryAfter": "2026-12-01T22:45:24.252Z"
     },
+    "tiezbro/paseo-agy-acp": {
+      "repositoryId": 1325155347,
+      "headSha": "884428537100b73ae7188d036e23e3917c4bf460",
+      "pushedAt": "2026-12-13T09:03:08Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "tison-g/antigravity-openmemory-plugin": {
       "repositoryId": 1172252146,
       "headSha": "6192c61d1a62bd2d0e8e8fda09d9cc5c4d6871a7",
@@ -3175,9 +4467,15 @@
     "todd866/antigravity-mission-control": {
       "repositoryId": 1469566572,
       "headSha": "912cfb9147d32af0f63fd620ce45d5d46bba5e85",
+      "pushedAt": "2026-11-24T11:52:26Z",
       "reason": "ERR_UNBUNDLED_NPM_DEPS",
-      "checkedAt": "2026-11-24T22:45:24.252Z",
-      "retryAfter": "2026-12-01T22:45:24.252Z"
+      "policyClass": "fixable_packaging",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T22:45:24.252Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-18T04:01:15.384Z",
+      "retryAfter": "2026-12-18T04:01:15.384Z",
+      "validatorVersion": 3
     },
     "tolyk/antigravity-plugin-cc": {
       "repositoryId": 1270719088,
@@ -3200,6 +4498,19 @@
       "checkedAt": "2026-11-24T22:45:24.252Z",
       "retryAfter": "2026-12-01T22:45:24.252Z"
     },
+    "topjohnwu/agy-gyro": {
+      "repositoryId": 1349286899,
+      "headSha": "90ed28ab4ab397ae9f1fbec221f5b43b428b8bb7",
+      "pushedAt": "2026-12-02T00:28:08Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
+    },
     "toriskr/orca-toris-neon": {
       "repositoryId": 1463752746,
       "headSha": "8a2ad6e44fe0c715bd8ae84c52ad22407c8858b6",
@@ -3207,12 +4518,51 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "tphakala/agy-mcp": {
+      "repositoryId": 1263888224,
+      "headSha": "e712841c8cc99df989b9f060395d5033ea68a39b",
+      "pushedAt": "2026-12-15T13:47:46Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "tradertanmay/agent-opt": {
       "repositoryId": 1425027657,
       "headSha": "a7f770f2e74b4844aa411a5600bee5262e69174f",
       "reason": "ERR_MISSING_PLUGIN_JSON",
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
+    },
+    "trustybird/agy-unlock": {
+      "repositoryId": 1410244569,
+      "headSha": "be2fa35a206bdb876bc25d72d3d4f4f1885c31c4",
+      "pushedAt": "2026-12-15T12:41:54Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "trustybird/avencores-open-antigravity-patcher": {
+      "repositoryId": 1387644869,
+      "headSha": "b59258fbc2f4c397e3b752c5a9033b5185bd9641",
+      "pushedAt": "2026-09-25T14:24:26Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-22T08:49:15.384Z",
+      "retryAfter": "2026-12-22T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "truverifai/antigravity-plugins": {
       "repositoryId": 1317553199,
@@ -3249,6 +4599,19 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "ultrafastmov/ultrafast": {
+      "repositoryId": 1466833909,
+      "headSha": "502bdfe06b36ca9b7bf1938c50fb23d2993b7aa3",
+      "pushedAt": "2026-12-15T08:28:11Z",
+      "reason": "ERR_TAR_SYMLINK_FORBIDDEN",
+      "policyClass": "fixable_packaging",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-16T20:49:15.384Z",
+      "retryAfter": "2026-12-16T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "undersdand/antigravity-guide-zh": {
       "repositoryId": 1450176260,
       "headSha": "539f2be2f5e28abfff9610226bb664a6f0c6d276",
@@ -3284,12 +4647,38 @@
       "checkedAt": "2026-11-24T22:45:24.252Z",
       "retryAfter": "2026-12-01T22:45:24.252Z"
     },
+    "vezlin1/antigravity-bypass-russia": {
+      "repositoryId": 1342255803,
+      "headSha": "abd667beba06d80bd04683f67951289b70bbb8e9",
+      "pushedAt": "2026-12-12T14:33:25Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "viateai/viate-plugin-antigravity": {
       "repositoryId": 1468519988,
       "headSha": "5644af44f69abefedb8fb0a6c6dbe264a729db10",
       "reason": "ERR_MISSING_PLUGIN_JSON",
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
+    },
+    "vibex-ai/vibex": {
+      "repositoryId": 1317033918,
+      "headSha": "ed04586cfef7a8d1171b2f553ae87e73f9446d66",
+      "pushedAt": "2026-12-16T08:21:55Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "vidurb/bb-plugin-antigravity-native": {
       "repositoryId": 1445895355,
@@ -3335,10 +4724,42 @@
     },
     "wassim-azi/agy-powerline": {
       "repositoryId": 1414619170,
-      "headSha": "7dd37d9d8f1b3e007510ab6da5568750bd11ce4b",
+      "headSha": "3df2c82bef8f4bdb9a1619f490df536260326ecf",
+      "pushedAt": "2026-12-15T22:26:39Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T22:45:24.252Z",
-      "retryAfter": "2026-12-01T22:45:24.252Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T22:45:24.252Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "webinstudio-plugins/webin-mcpize-intel-server": {
+      "repositoryId": 1495217822,
+      "headSha": "76dc264dbea71ac056f04663b8fcfeabdb25c83c",
+      "pushedAt": "2026-12-16T07:53:56Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
+    "weby-homelab/antigravity-cli-statusline": {
+      "repositoryId": 1270146800,
+      "headSha": "861572016047f281ca26ed3005451b3328f53ab8",
+      "pushedAt": "2026-12-10T08:25:49Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "wedreamer/astrbot_plugin_antigravity": {
       "repositoryId": 1402922913,
@@ -3347,17 +4768,30 @@
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
     },
+    "werdio325-png/antigravity-android": {
+      "repositoryId": 1366482671,
+      "headSha": "cbf132ecdeeba3fa01376127f19f32964656d0ed",
+      "pushedAt": "2026-11-09T18:34:23Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-22T08:49:15.384Z",
+      "retryAfter": "2026-12-22T08:49:15.384Z",
+      "validatorVersion": 3
+    },
     "whitebr1ck/agy-powertools": {
       "repositoryId": 1460598165,
-      "headSha": "8f5310eb863a21bf75809f2904a00a94e00807ed",
-      "pushedAt": "2026-12-02T11:53:17Z",
-      "reason": "ERR_FOREIGN_HOST_HOOKS",
-      "policyClass": "default",
-      "failureCount": 2,
+      "headSha": "be698069a425afbc6645f9d73f43986be713a706",
+      "pushedAt": "2026-12-16T08:47:55Z",
+      "reason": "ERR_UNBUNDLED_NPM_DEPS",
+      "policyClass": "fixable_packaging",
+      "failureCount": 1,
       "firstSeenAt": "2026-11-24T22:45:24.252Z",
-      "checkedAt": "2026-12-02T12:39:33.599Z",
-      "nextProbeAt": "2026-12-09T12:39:33.599Z",
-      "retryAfter": "2026-12-09T12:39:33.599Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-16T20:49:15.384Z",
+      "retryAfter": "2026-12-16T20:49:15.384Z",
       "validatorVersion": 3
     },
     "whitetowerai/ohmygame-plugins": {
@@ -3369,10 +4803,16 @@
     },
     "wilkomarketing/antigravity-n8n-skills": {
       "repositoryId": 1135802919,
-      "headSha": "2aa931e70bf8bf8b2ebb37292d331c7e5e62ff8c",
+      "headSha": "f998a7101c65f702b4eeef54adc9bdd33b946cc2",
+      "pushedAt": "2026-12-09T16:07:55Z",
       "reason": "ERR_MISSING_PLUGIN_JSON",
-      "checkedAt": "2026-11-24T10:24:57.793Z",
-      "retryAfter": "2026-12-01T10:24:57.793Z"
+      "policyClass": "missing_manifest",
+      "failureCount": 2,
+      "firstSeenAt": "2026-11-24T10:24:57.793Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-19T08:49:15.384Z",
+      "retryAfter": "2026-12-19T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "williams-campos/antigravity-plugin-for-cc": {
       "repositoryId": 1460640253,
@@ -3388,12 +4828,38 @@
       "checkedAt": "2026-11-24T22:45:24.252Z",
       "retryAfter": "2026-12-01T22:45:24.252Z"
     },
+    "wiseyaroslav28/antigravity-features-v2": {
+      "repositoryId": 1429112423,
+      "headSha": "c70f86219044f0bbbc092ca82200a0c1f370a449",
+      "pushedAt": "2026-12-16T02:55:20Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
+    },
     "witwave-ai/witself": {
       "repositoryId": 1281690852,
       "headSha": "2a55408244ec985e2d0971f6024a197e9c86b9e5",
       "reason": "ERR_MISSING_PLUGIN_JSON",
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
+    },
+    "wllzhang/awesome-antigravity-tools": {
+      "repositoryId": 1461208959,
+      "headSha": "bc34b6a8bce3773d18cdee8aff7cb03d102f90a8",
+      "pushedAt": "2026-12-16T02:51:51Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-17T20:49:15.384Z",
+      "retryAfter": "2026-12-17T20:49:15.384Z",
+      "validatorVersion": 3
     },
     "wmgx/claude-codex-bridge": {
       "repositoryId": 1458354375,
@@ -3443,6 +4909,19 @@
       "reason": "ERR_NOT_ANTIGRAVITY_PLUGIN",
       "checkedAt": "2026-11-24T10:24:57.793Z",
       "retryAfter": "2026-12-01T10:24:57.793Z"
+    },
+    "xiaolai/cc-suite": {
+      "repositoryId": 1242252209,
+      "headSha": "a0e97ad076b66a114bd6eb12f1a6486a38ff51dc",
+      "pushedAt": "2026-10-19T02:34:22Z",
+      "reason": "ERR_MISSING_PLUGIN_JSON",
+      "policyClass": "missing_manifest",
+      "failureCount": 1,
+      "firstSeenAt": "2026-12-16T08:49:15.384Z",
+      "checkedAt": "2026-12-16T08:49:15.384Z",
+      "nextProbeAt": "2026-12-22T08:49:15.384Z",
+      "retryAfter": "2026-12-22T08:49:15.384Z",
+      "validatorVersion": 3
     },
     "xiaolai/nlpm": {
       "repositoryId": 1191355668,
