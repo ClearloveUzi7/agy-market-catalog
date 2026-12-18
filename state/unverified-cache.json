@@ -1652,7 +1652,10 @@
         "hasCiTests": false
       },
       "discoverySources": [
-        "aggregator:bitq-m__awesome-antigravity-plugins"
+        "aggregator:bitq-m__awesome-antigravity-plugins",
+        "code:C2-sidecar",
+        "code:C6a-sidecar-uri",
+        "code:C6b-custom-uri"
       ],
       "updatedAt": "2026-12-17T08:40:25Z"
     },
@@ -1675,7 +1678,7 @@
         "ownerId": 362227106,
         "stars": 7,
         "pluginRoot": ".",
-        "pushedAt": "2026-12-17T06:29:09Z"
+        "pushedAt": "2026-12-18T04:28:46Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/agy-plugins/APT/archive/2b0c366cd3814207788d5d621b4d2b8ba9a63706.tar.gz",
@@ -1738,7 +1741,9 @@
         "hasCiTests": true
       },
       "discoverySources": [
-        "aggregator:bitq-m__awesome-antigravity-plugins"
+        "aggregator:bitq-m__awesome-antigravity-plugins",
+        "code:C2-sidecar",
+        "search:Q2-readme-antigravity-sidecar"
       ],
       "updatedAt": "2026-12-17T06:30:15Z"
     },
@@ -2415,7 +2420,7 @@
         "url": "https://github.com/aishadiaodeqishui/agy-monitor",
         "repositoryId": 1464881957,
         "ownerId": 110751900,
-        "stars": 218,
+        "stars": 220,
         "pluginRoot": ".",
         "pushedAt": "2026-12-17T03:43:50Z"
       },
@@ -2490,6 +2495,8 @@
       "discoverySources": [
         "aggregator:bitq-m__awesome-antigravity-plugins",
         "aggregator:wllzhang__awesome-antigravity-tools",
+        "code:C2-sidecar",
+        "code:C6a-sidecar-uri",
         "search:Q-auto-topic:statusline"
       ],
       "updatedAt": "2026-12-17T03:44:10Z"
@@ -4218,7 +4225,12 @@
         ],
         "hostEnhancementKind": []
       },
-      "updatedAt": "2026-11-24T21:40:09Z"
+      "updatedAt": "2026-11-24T21:40:09Z",
+      "_liveness": {
+        "missCount": 1,
+        "firstMissedAt": "2026-12-18T05:53:33.661Z",
+        "lastCheckedAt": "2026-12-18T05:53:33.661Z"
+      }
     },
     {
       "id": "aliczin__ai-native-management--plugins-morgen-management",
@@ -4280,7 +4292,12 @@
         ],
         "hostEnhancementKind": []
       },
-      "updatedAt": "2026-11-24T21:40:09Z"
+      "updatedAt": "2026-11-24T21:40:09Z",
+      "_liveness": {
+        "missCount": 1,
+        "firstMissedAt": "2026-12-18T05:53:33.661Z",
+        "lastCheckedAt": "2026-12-18T05:53:33.661Z"
+      }
     },
     {
       "id": "aliczin__ai-native-management--plugins-telegram-personal",
@@ -4342,7 +4359,12 @@
         ],
         "hostEnhancementKind": []
       },
-      "updatedAt": "2026-11-24T21:40:09Z"
+      "updatedAt": "2026-11-24T21:40:09Z",
+      "_liveness": {
+        "missCount": 1,
+        "firstMissedAt": "2026-12-18T05:53:33.661Z",
+        "lastCheckedAt": "2026-12-18T05:53:33.661Z"
+      }
     },
     {
       "id": "aliczin__ai-native-management--plugins-todoist-management",
@@ -4403,7 +4425,12 @@
         ],
         "hostEnhancementKind": []
       },
-      "updatedAt": "2026-11-24T21:40:09Z"
+      "updatedAt": "2026-11-24T21:40:09Z",
+      "_liveness": {
+        "missCount": 1,
+        "firstMissedAt": "2026-12-18T05:53:33.661Z",
+        "lastCheckedAt": "2026-12-18T05:53:33.661Z"
+      }
     },
     {
       "id": "aliczin__ai-native-management--plugins-yandex360",
@@ -4465,7 +4492,12 @@
         ],
         "hostEnhancementKind": []
       },
-      "updatedAt": "2026-11-24T21:40:09Z"
+      "updatedAt": "2026-11-24T21:40:09Z",
+      "_liveness": {
+        "missCount": 1,
+        "firstMissedAt": "2026-12-18T05:53:33.661Z",
+        "lastCheckedAt": "2026-12-18T05:53:33.661Z"
+      }
     },
     {
       "id": "alifakbxr__pilah",
@@ -5639,7 +5671,7 @@
         "url": "https://github.com/Anarcadia/Amark-antigravity-editor",
         "repositoryId": 1476342795,
         "ownerId": 48578355,
-        "stars": 23,
+        "stars": 24,
         "pluginRoot": ".",
         "pushedAt": "2026-12-14T10:27:11Z"
       },
@@ -5703,6 +5735,7 @@
       },
       "discoverySources": [
         "search:Q-auto-topic:mcp-app",
+        "search:Q2-topic-antigravity-qualified",
         "snowball:author"
       ],
       "updatedAt": "2026-12-14T10:27:17Z"
@@ -7499,7 +7532,8 @@
         "repositoryId": 1455902866,
         "ownerId": 216326895,
         "stars": 5,
-        "pluginRoot": "."
+        "pluginRoot": ".",
+        "pushedAt": "2026-11-12T23:26:54Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/Aphygo/Antigravity-cache/archive/fc0087658605aeb40faf3bf88365f01cbecd003f.tar.gz",
@@ -7619,6 +7653,7 @@
         "hasCiTests": true
       },
       "discoverySources": [
+        "search:Q1-topic-singular",
         "snowball:author"
       ],
       "updatedAt": "2026-12-01T15:51:43Z"
@@ -7773,7 +7808,8 @@
         "repositoryId": 1470530174,
         "ownerId": 38737795,
         "stars": 0,
-        "pluginRoot": "."
+        "pluginRoot": ".",
+        "pushedAt": "2026-11-24T17:42:52Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/archizzl/nonprofit-skills-gvp/archive/247807e186362ff12c50a1c396b90b101adafe78.tar.gz",
@@ -8112,7 +8148,8 @@
         "hasCiTests": false
       },
       "discoverySources": [
-        "bridge:npm"
+        "bridge:npm",
+        "search:Q1-topic-singular"
       ],
       "updatedAt": "2026-12-10T05:38:00Z"
     },
@@ -8433,7 +8470,7 @@
         "ownerId": 287228339,
         "stars": 1,
         "pluginRoot": ".",
-        "pushedAt": "2026-12-16T19:57:38Z"
+        "pushedAt": "2026-12-17T18:35:01Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/asimokat/imzala-eklenti/archive/fe87217deff1e2b8f0862b6246cf4745f718157d.tar.gz",
@@ -8599,7 +8636,7 @@
         "ownerId": 287228339,
         "stars": 0,
         "pluginRoot": ".",
-        "pushedAt": "2026-12-17T08:51:05Z"
+        "pushedAt": "2026-12-17T16:05:10Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/asimokat/iprwise-eklenti/archive/fb609b1bb84748764022bfddc775d6bf5dbab274.tar.gz",
@@ -9065,7 +9102,8 @@
         "hasCiTests": true
       },
       "discoverySources": [
-        "aggregator:wllzhang__awesome-antigravity-tools"
+        "aggregator:wllzhang__awesome-antigravity-tools",
+        "code:C2-sidecar"
       ],
       "updatedAt": "2026-12-17T09:54:20Z"
     },
@@ -9226,7 +9264,8 @@
         "repositoryId": 1415692062,
         "ownerId": 119793489,
         "stars": 0,
-        "pluginRoot": "."
+        "pluginRoot": ".",
+        "pushedAt": "2026-10-30T13:25:12Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/auxghlann/pick-me/archive/31062cf47025195bed0fc5f54ace94dc91de8348.tar.gz",
@@ -10355,7 +10394,8 @@
         "repositoryId": 1266682526,
         "ownerId": 31864042,
         "stars": 8,
-        "pluginRoot": "."
+        "pluginRoot": ".",
+        "pushedAt": "2026-11-18T23:43:28Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/bikemeardsley/GlideGrail.md/archive/e3272c76e17788748653d25fa92076b0471afbb5.tar.gz",
@@ -10665,7 +10705,8 @@
       },
       "discoverySources": [
         "aggregator:bitq-m__awesome-antigravity-plugins",
-        "search:Q1-topic-plural"
+        "search:Q1-topic-plural",
+        "search:Q1-topic-singular"
       ],
       "updatedAt": "2026-12-07T08:18:59Z"
     },
@@ -10745,6 +10786,7 @@
       "discoverySources": [
         "aggregator:bitq-m__awesome-antigravity-plugins",
         "search:Q1-topic-plural",
+        "search:Q1-topic-singular",
         "search:Q2-topic-google-antigravity-qualified",
         "snowball:author"
       ],
@@ -10825,7 +10867,8 @@
       },
       "discoverySources": [
         "aggregator:bitq-m__awesome-antigravity-plugins",
-        "search:Q1-topic-plural"
+        "search:Q1-topic-plural",
+        "search:Q1-topic-singular"
       ],
       "updatedAt": "2026-11-30T09:52:59Z"
     },
@@ -12020,6 +12063,8 @@
         "hasCiTests": false
       },
       "discoverySources": [
+        "search:Q2-topic-antigravity-qualified",
+        "search:Q2-topic-google-antigravity-qualified",
         "snowball:readme"
       ],
       "updatedAt": "2026-12-16T08:46:12Z"
@@ -14233,7 +14278,12 @@
         ],
         "hostEnhancementKind": []
       },
-      "updatedAt": "2026-11-15T19:50:40Z"
+      "updatedAt": "2026-11-15T19:50:40Z",
+      "_liveness": {
+        "missCount": 1,
+        "firstMissedAt": "2026-12-18T05:53:33.661Z",
+        "lastCheckedAt": "2026-12-18T05:53:33.661Z"
+      }
     },
     {
       "id": "datadog-labs__antigravity-plugin",
@@ -14582,7 +14632,8 @@
       },
       "discoverySources": [
         "aggregator:bitq-m__awesome-antigravity-plugins",
-        "search:Q-auto-topic:mcp-app"
+        "search:Q-auto-topic:mcp-app",
+        "search:Q1-topic-singular"
       ],
       "updatedAt": "2026-12-10T07:56:24Z"
     },
@@ -14808,7 +14859,7 @@
         "url": "https://github.com/Dgkncn/antigravity-breakarmor",
         "repositoryId": 1493426783,
         "ownerId": 86799516,
-        "stars": 543,
+        "stars": 553,
         "pluginRoot": "materials/plugin",
         "pushedAt": "2026-12-12T02:53:03Z",
         "createdAt": "2026-12-12T02:50:44Z"
@@ -15234,7 +15285,8 @@
         "repositoryId": 1455931706,
         "ownerId": 47390021,
         "stars": 0,
-        "pluginRoot": "."
+        "pluginRoot": ".",
+        "pushedAt": "2026-11-13T12:54:22Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/dmbejar/hoy-planes-mcp/archive/4004b78d7ceff6e890bc1e68f59bea4f1004455b.tar.gz",
@@ -15710,7 +15762,7 @@
         "url": "https://github.com/Domush/antigravity-plugin-context-mode",
         "repositoryId": 1458117406,
         "ownerId": 1557976,
-        "stars": 231,
+        "stars": 233,
         "pluginRoot": ".",
         "pushedAt": "2026-12-06T15:38:05Z",
         "createdAt": "2026-11-14T19:48:07Z"
@@ -15782,6 +15834,7 @@
         "code:C2-sidecar",
         "code:C9-prompts",
         "search:Q-auto-topic:antigravity-skills",
+        "search:Q1-topic-singular",
         "search:Q2-name-singular"
       ],
       "updatedAt": "2026-12-06T15:38:31Z"
@@ -15859,7 +15912,8 @@
         "hasCiTests": true
       },
       "discoverySources": [
-        "bridge:npm"
+        "bridge:npm",
+        "search:Q1-topic-singular"
       ],
       "updatedAt": "2026-12-13T22:24:18Z"
     },
@@ -16034,6 +16088,8 @@
       },
       "discoverySources": [
         "bridge:npm",
+        "code:C2-sidecar",
+        "search:Q1-topic-singular",
         "snowball:author"
       ],
       "updatedAt": "2026-12-14T21:10:59Z"
@@ -16924,7 +16980,8 @@
         "repositoryId": 1467751798,
         "ownerId": 174041496,
         "stars": 1,
-        "pluginRoot": "."
+        "pluginRoot": ".",
+        "pushedAt": "2026-11-22T17:42:39Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/efaz1401/computer-use-mcp/archive/ee85eac1f453fcea7a2f5f25a49c803b423ebdc7.tar.gz",
@@ -19603,7 +19660,7 @@
         "url": "https://github.com/FACK-ANTHROPEEC/Tavern-In-AGY",
         "repositoryId": 1473937263,
         "ownerId": 302725614,
-        "stars": 98,
+        "stars": 102,
         "pluginRoot": "plugin",
         "pushedAt": "2026-12-17T04:19:36Z"
       },
@@ -20133,7 +20190,7 @@
         "url": "https://github.com/firecrawl/firecrawl-antigravity-plugin",
         "repositoryId": 1447543241,
         "ownerId": 135057108,
-        "stars": 1,
+        "stars": 2,
         "pluginRoot": ".",
         "pushedAt": "2026-12-16T21:09:46Z"
       },
@@ -20189,7 +20246,8 @@
         "hasCiTests": false
       },
       "discoverySources": [
-        "aggregator:bitq-m__awesome-antigravity-plugins"
+        "aggregator:bitq-m__awesome-antigravity-plugins",
+        "code:C4-dotdir"
       ],
       "updatedAt": "2026-12-16T21:09:46Z"
     },
@@ -21671,6 +21729,7 @@
       "discoverySources": [
         "aggregator:bitq-m__awesome-antigravity-plugins",
         "search:Q-auto-topic:antigravity-skills",
+        "search:Q1-topic-singular",
         "search:Q2-topic-google-antigravity-qualified"
       ],
       "updatedAt": "2026-12-05T16:12:56Z"
@@ -21693,7 +21752,8 @@
         "repositoryId": 1425648170,
         "ownerId": 132198568,
         "stars": 0,
-        "pluginRoot": "."
+        "pluginRoot": ".",
+        "pushedAt": "2026-10-19T13:27:50Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/Guydesalomon/dnaobs-gemini-plugin/archive/c48190cb62147fcd92348317bdc4830ac46281a6.tar.gz",
@@ -22311,7 +22371,8 @@
         "repositoryId": 1410482802,
         "ownerId": 286315471,
         "stars": 0,
-        "pluginRoot": "."
+        "pluginRoot": ".",
+        "pushedAt": "2026-11-11T20:53:32Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/HalcyonTech-LTDA/modern-docker-best-practices/archive/475ccfd9daf05bfc6ccbfdc30753744752e72005.tar.gz",
@@ -22429,7 +22490,8 @@
         "repositoryId": 1449855714,
         "ownerId": 286315471,
         "stars": 0,
-        "pluginRoot": "."
+        "pluginRoot": ".",
+        "pushedAt": "2026-11-11T20:53:42Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/HalcyonTech-LTDA/modern-github-actions-best-practices/archive/71f8ce61ffbeda27b07d0b15e345fa87108cc182.tar.gz",
@@ -22670,7 +22732,8 @@
         "repositoryId": 1445684190,
         "ownerId": 286315471,
         "stars": 0,
-        "pluginRoot": "."
+        "pluginRoot": ".",
+        "pushedAt": "2026-11-11T20:54:21Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/HalcyonTech-LTDA/modern-opentofu-best-practices/archive/439a90f3d71a51720202c26c74285bf037edf93b.tar.gz",
@@ -22846,6 +22909,7 @@
         "hasCiTests": false
       },
       "discoverySources": [
+        "search:Q1-topic-singular",
         "snowball:author"
       ],
       "updatedAt": "2026-12-11T20:04:18Z"
@@ -23361,7 +23425,8 @@
         "repositoryId": 1377314062,
         "ownerId": 331319732,
         "stars": 0,
-        "pluginRoot": "."
+        "pluginRoot": ".",
+        "pushedAt": "2026-11-01T02:42:56Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/HelixMediaLabs/jotter-plugin/archive/d738df0916cb0f9e02cac57ca1717da2446bbc22.tar.gz",
@@ -23825,6 +23890,7 @@
       "discoverySources": [
         "aggregator:bitq-m__awesome-antigravity-plugins",
         "search:Q-auto-topic:antigravity-skills",
+        "search:Q1-topic-singular",
         "search:Q2-name-singular",
         "search:Q2-topic-google-antigravity-qualified"
       ],
@@ -24281,6 +24347,7 @@
         "hasCiTests": true
       },
       "discoverySources": [
+        "search:Q1-topic-singular",
         "snowball:author"
       ],
       "updatedAt": "2026-12-08T09:02:47Z"
@@ -24539,7 +24606,8 @@
       },
       "discoverySources": [
         "aggregator:bitq-m__awesome-antigravity-plugins",
-        "search:Q2-readme-antigravity-sidecar"
+        "search:Q2-readme-antigravity-sidecar",
+        "search:Q2-topic-antigravity-qualified"
       ],
       "updatedAt": "2026-12-15T09:21:39Z"
     },
@@ -24943,8 +25011,9 @@
         "url": "https://github.com/hwei/agy-advisor",
         "repositoryId": 1363972754,
         "ownerId": 814065,
-        "stars": 1,
-        "pluginRoot": "."
+        "stars": 2,
+        "pluginRoot": ".",
+        "pushedAt": "2026-09-11T06:21:47Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/hwei/agy-advisor/archive/0f2ae11c9d18f202fd85a76c4b52e8b232ea952c.tar.gz",
@@ -25457,7 +25526,8 @@
         "repositoryId": 1456891582,
         "ownerId": 207231917,
         "stars": 0,
-        "pluginRoot": "."
+        "pluginRoot": ".",
+        "pushedAt": "2026-11-13T18:19:12Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/imarufbillah/antigravity-context-meter/archive/e6274063180ac2ddb448597c48ee2a777111b4fd.tar.gz",
@@ -26857,7 +26927,8 @@
         "repositoryId": 1465541954,
         "ownerId": 264262314,
         "stars": 0,
-        "pluginRoot": "."
+        "pluginRoot": ".",
+        "pushedAt": "2026-11-20T14:43:05Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/jdsgnrinfo/unsloop-antigravity/archive/08d2078492b4588adc5c0a5f4c22b5d27478526c.tar.gz",
@@ -26978,7 +27049,7 @@
         "url": "https://github.com/JerryXiong/agy-bot",
         "repositoryId": 1480311072,
         "ownerId": 2689488,
-        "stars": 49,
+        "stars": 50,
         "pluginRoot": ".",
         "pushedAt": "2026-12-16T14:13:49Z"
       },
@@ -27034,7 +27105,10 @@
         "hasCiTests": true
       },
       "discoverySources": [
-        "aggregator:wllzhang__awesome-antigravity-tools"
+        "aggregator:wllzhang__awesome-antigravity-tools",
+        "code:C2-sidecar",
+        "code:C6a-sidecar-uri",
+        "search:Q2-readme-antigravity-sidecar"
       ],
       "updatedAt": "2026-12-16T10:09:19Z"
     },
@@ -27458,7 +27532,7 @@
         "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy",
         "repositoryId": 1477442113,
         "ownerId": 3236682,
-        "stars": 208,
+        "stars": 209,
         "pluginRoot": ".",
         "pushedAt": "2026-11-30T13:27:21Z",
         "createdAt": "2026-11-30T06:12:21Z"
@@ -27519,7 +27593,8 @@
       },
       "discoverySources": [
         "aggregator:wllzhang__awesome-antigravity-tools",
-        "search:Q-auto-topic:mcp-app"
+        "search:Q-auto-topic:mcp-app",
+        "search:Q1-topic-singular"
       ],
       "updatedAt": "2026-11-30T13:27:22Z"
     },
@@ -27739,7 +27814,8 @@
         "repositoryId": 1454759226,
         "ownerId": 160690954,
         "stars": 0,
-        "pluginRoot": "."
+        "pluginRoot": ".",
+        "pushedAt": "2026-11-12T06:12:56Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/JsonLee12138/agy-code-graph/archive/0bbc78da49203e76c3d7a5d501f511cc1adb8952.tar.gz",
@@ -29888,7 +29964,8 @@
         "repositoryId": 1456144938,
         "ownerId": 44469119,
         "stars": 0,
-        "pluginRoot": "."
+        "pluginRoot": ".",
+        "pushedAt": "2026-11-13T04:22:38Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/LanTingxin/magpie-usage/archive/3058fea9e9e9796063c7784e5cf215a01b1abca4.tar.gz",
@@ -30685,7 +30762,8 @@
         "hasCiTests": false
       },
       "discoverySources": [
-        "bridge:npm"
+        "bridge:npm",
+        "search:Q1-topic-singular"
       ],
       "updatedAt": "2026-12-08T03:09:51Z"
     },
@@ -32322,7 +32400,7 @@
         "url": "https://github.com/Lumidarin/agy-capsule",
         "repositoryId": 1457736163,
         "ownerId": 64877328,
-        "stars": 537,
+        "stars": 538,
         "pluginRoot": "agy-capsule",
         "pushedAt": "2026-12-16T02:11:03Z",
         "createdAt": "2026-11-14T12:35:22Z"
@@ -32603,7 +32681,7 @@
         "url": "https://github.com/Lyl101010/antigravity-codex-monitor",
         "repositoryId": 1473123148,
         "ownerId": 268101488,
-        "stars": 134,
+        "stars": 135,
         "pluginRoot": "plugin",
         "pushedAt": "2026-12-17T05:05:46Z"
       },
@@ -32670,7 +32748,9 @@
       },
       "discoverySources": [
         "aggregator:bitq-m__awesome-antigravity-plugins",
-        "search:Q-auto-topic:mcp-app"
+        "code:C6b-custom-uri",
+        "search:Q-auto-topic:mcp-app",
+        "search:Q2-topic-google-antigravity-qualified"
       ],
       "updatedAt": "2026-12-17T05:05:46Z"
     },
@@ -32750,6 +32830,7 @@
       "discoverySources": [
         "aggregator:bitq-m__awesome-antigravity-plugins",
         "search:Q1-topic-plural",
+        "search:Q1-topic-singular",
         "search:Q2-topic-google-antigravity-qualified"
       ],
       "updatedAt": "2026-12-10T10:01:13Z"
@@ -35526,6 +35607,7 @@
       },
       "discoverySources": [
         "aggregator:bitq-m__awesome-antigravity-plugins",
+        "search:Q1-topic-singular",
         "search:Q2-name-singular"
       ],
       "updatedAt": "2026-12-10T01:03:24Z"
@@ -37567,7 +37649,8 @@
         "repositoryId": 1467013666,
         "ownerId": 25581636,
         "stars": 0,
-        "pluginRoot": "."
+        "pluginRoot": ".",
+        "pushedAt": "2026-11-24T18:49:10Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/nishantshaligram/nexus-pilot-cortex/archive/d39e691fb6c8e038ba42258fbac01709d3710e69.tar.gz",
@@ -39514,7 +39597,8 @@
         "repositoryId": 1470762886,
         "ownerId": 360833696,
         "stars": 0,
-        "pluginRoot": "plugin"
+        "pluginRoot": "plugin",
+        "pushedAt": "2026-11-24T20:15:40Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/OpentoolRadar/agy-super-agent/archive/d94d5ac00682b2d3d6f77588a146274ef12f6db7.tar.gz",
@@ -41805,7 +41889,8 @@
         "hasCiTests": true
       },
       "discoverySources": [
-        "bridge:npm"
+        "bridge:npm",
+        "code:C4-dotdir"
       ],
       "updatedAt": "2026-12-15T11:51:24Z"
     },
@@ -42919,7 +43004,8 @@
         "hasCiTests": false
       },
       "discoverySources": [
-        "aggregator:bitq-m__awesome-antigravity-plugins"
+        "aggregator:bitq-m__awesome-antigravity-plugins",
+        "search:Q1-topic-singular"
       ],
       "updatedAt": "2026-12-09T18:45:29Z",
       "lineage": {
@@ -43919,7 +44005,8 @@
       },
       "discoverySources": [
         "aggregator:bitq-m__awesome-antigravity-plugins",
-        "search:Q-auto-topic:mcp-app"
+        "search:Q-auto-topic:mcp-app",
+        "search:Q2-topic-google-antigravity-qualified"
       ],
       "updatedAt": "2026-12-16T12:26:42Z"
     },
@@ -45443,7 +45530,8 @@
         "repositoryId": 1468326978,
         "ownerId": 105392972,
         "stars": 0,
-        "pluginRoot": "."
+        "pluginRoot": ".",
+        "pushedAt": "2026-11-23T06:25:24Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/Remilya/gemini-omni-mcp/archive/c1c17fca45653d3b921b7894215c5e44ee74e7eb.tar.gz",
@@ -45695,7 +45783,8 @@
         "hasCiTests": true
       },
       "discoverySources": [
-        "aggregator:bitq-m__awesome-antigravity-plugins"
+        "aggregator:bitq-m__awesome-antigravity-plugins",
+        "search:Q1-topic-singular"
       ],
       "updatedAt": "2026-12-10T07:01:10Z"
     },
@@ -46890,6 +46979,7 @@
         "hasCiTests": true
       },
       "discoverySources": [
+        "search:Q1-topic-singular",
         "snowball:author"
       ],
       "updatedAt": "2026-12-01T07:10:10Z"
@@ -47276,7 +47366,9 @@
         "hasCiTests": true
       },
       "discoverySources": [
-        "aggregator:bitq-m__awesome-antigravity-plugins"
+        "aggregator:bitq-m__awesome-antigravity-plugins",
+        "bridge:npm",
+        "search:Q1-topic-singular"
       ],
       "updatedAt": "2026-12-07T15:07:41Z"
     },
@@ -48148,7 +48240,8 @@
         "hasCiTests": true
       },
       "discoverySources": [
-        "bridge:npm"
+        "bridge:npm",
+        "search:Q1-topic-singular"
       ],
       "updatedAt": "2026-12-11T02:48:57Z"
     },
@@ -53329,7 +53422,7 @@
         "url": "https://github.com/souhhcong/antigravity-context-intelligence",
         "repositoryId": 1482334356,
         "ownerId": 41003815,
-        "stars": 54,
+        "stars": 55,
         "pluginRoot": ".",
         "pushedAt": "2026-12-16T01:54:40Z",
         "createdAt": "2026-12-03T15:35:54Z"
@@ -53893,7 +53986,12 @@
         "hookEvents": [],
         "hostEnhancementKind": []
       },
-      "updatedAt": "2026-11-23T11:46:21Z"
+      "updatedAt": "2026-11-23T11:46:21Z",
+      "_liveness": {
+        "missCount": 1,
+        "firstMissedAt": "2026-12-18T05:53:33.661Z",
+        "lastCheckedAt": "2026-12-18T05:53:33.661Z"
+      }
     },
     {
       "id": "starkly1__antigravity-plugins--engineering-protocols",
@@ -53955,7 +54053,12 @@
         "hookEvents": [],
         "hostEnhancementKind": []
       },
-      "updatedAt": "2026-11-23T11:46:21Z"
+      "updatedAt": "2026-11-23T11:46:21Z",
+      "_liveness": {
+        "missCount": 1,
+        "firstMissedAt": "2026-12-18T05:53:33.661Z",
+        "lastCheckedAt": "2026-12-18T05:53:33.661Z"
+      }
     },
     {
       "id": "starkly1__antigravity-plugins--finance-workflows",
@@ -54014,7 +54117,12 @@
         "hookEvents": [],
         "hostEnhancementKind": []
       },
-      "updatedAt": "2026-11-23T11:46:21Z"
+      "updatedAt": "2026-11-23T11:46:21Z",
+      "_liveness": {
+        "missCount": 1,
+        "firstMissedAt": "2026-12-18T05:53:33.661Z",
+        "lastCheckedAt": "2026-12-18T05:53:33.661Z"
+      }
     },
     {
       "id": "starkly1__antigravity-plugins--office-documents",
@@ -54073,7 +54181,12 @@
         "hookEvents": [],
         "hostEnhancementKind": []
       },
-      "updatedAt": "2026-11-23T11:46:21Z"
+      "updatedAt": "2026-11-23T11:46:21Z",
+      "_liveness": {
+        "missCount": 1,
+        "firstMissedAt": "2026-12-18T05:53:33.661Z",
+        "lastCheckedAt": "2026-12-18T05:53:33.661Z"
+      }
     },
     {
       "id": "starkly1__antigravity-plugins--writing-and-learning",
@@ -54132,7 +54245,12 @@
         "hookEvents": [],
         "hostEnhancementKind": []
       },
-      "updatedAt": "2026-11-23T11:46:21Z"
+      "updatedAt": "2026-11-23T11:46:21Z",
+      "_liveness": {
+        "missCount": 1,
+        "firstMissedAt": "2026-12-18T05:53:33.661Z",
+        "lastCheckedAt": "2026-12-18T05:53:33.661Z"
+      }
     },
     {
       "id": "statedock__statedock-plugins--adapters-antigravity",
@@ -55615,7 +55733,8 @@
       },
       "discoverySources": [
         "bridge:npm",
-        "search:Q-auto-topic:antigravity-skills"
+        "search:Q-auto-topic:antigravity-skills",
+        "search:Q2-topic-google-antigravity-qualified"
       ],
       "updatedAt": "2026-12-16T13:29:15Z"
     },
@@ -55763,6 +55882,7 @@
         "aggregator:bitq-m__awesome-antigravity-plugins",
         "search:Q-auto-topic:mcp-app",
         "search:Q1-topic-singular",
+        "search:Q2-readme-antigravity-mcp-plugins-dir",
         "search:Q2-topic-antigravity-qualified",
         "search:Q2-topic-google-antigravity-qualified"
       ],
@@ -56415,7 +56535,8 @@
         "hasCiTests": true
       },
       "discoverySources": [
-        "bridge:npm"
+        "bridge:npm",
+        "code:C4-dotdir"
       ],
       "updatedAt": "2026-12-08T07:56:26Z"
     },
@@ -58978,7 +59099,8 @@
         "repositoryId": 1470294974,
         "ownerId": 320439149,
         "stars": 0,
-        "pluginRoot": "plugin/hermes-core"
+        "pluginRoot": "plugin/hermes-core",
+        "pushedAt": "2026-11-24T15:45:19Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/vexahostdev/antigravity-architectur-hermes-agent/archive/721d671002b3d7aa401c6dbdbe92cb90c320b860.tar.gz",
@@ -59908,9 +60030,9 @@
         "url": "https://github.com/wangbingnan136/agy-max",
         "repositoryId": 1470340251,
         "ownerId": 42114835,
-        "stars": 253,
+        "stars": 255,
         "pluginRoot": ".",
-        "pushedAt": "2026-12-17T04:52:53Z"
+        "pushedAt": "2026-12-18T05:28:00Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/wangbingnan136/agy-max/archive/5985afb47ee2380779eca3753ef74055b3389599.tar.gz",
@@ -59971,7 +60093,8 @@
       },
       "discoverySources": [
         "aggregator:bitq-m__awesome-antigravity-plugins",
-        "aggregator:wllzhang__awesome-antigravity-tools"
+        "aggregator:wllzhang__awesome-antigravity-tools",
+        "code:C2-sidecar"
       ],
       "updatedAt": "2026-12-16T09:49:25Z"
     },
@@ -59993,7 +60116,8 @@
         "repositoryId": 1453510254,
         "ownerId": 147308014,
         "stars": 0,
-        "pluginRoot": "."
+        "pluginRoot": ".",
+        "pushedAt": "2026-11-13T01:58:23Z"
       },
       "distribution": {
         "tarballUrl": "https://github.com/warptech-xyz/ether-plugin/archive/0f140e70f640557c6ab9c1bed0dc7a320d5655da.tar.gz",
@@ -60591,7 +60715,7 @@
         "url": "https://github.com/WeZZard/antigravity-flow",
         "repositoryId": 1466173423,
         "ownerId": 960509,
-        "stars": 319,
+        "stars": 323,
         "pluginRoot": ".",
         "pushedAt": "2026-11-21T04:44:28Z"
       },
@@ -62858,7 +62982,8 @@
         "hasCiTests": false
       },
       "discoverySources": [
-        "aggregator:bitq-m__awesome-antigravity-plugins"
+        "aggregator:bitq-m__awesome-antigravity-plugins",
+        "search:Q2-readme-antigravity-mcp-plugins-dir"
       ],
       "updatedAt": "2026-12-16T02:54:17Z"
     },
@@ -63195,7 +63320,8 @@
       },
       "discoverySources": [
         "bridge:npm",
-        "search:Q-auto-topic:mcp-app"
+        "search:Q-auto-topic:mcp-app",
+        "search:Q1-topic-singular"
       ],
       "updatedAt": "2026-12-11T07:36:18Z"
     },
@@ -63906,7 +64032,8 @@
         "hasCiTests": false
       },
       "discoverySources": [
-        "cli-repo"
+        "cli-repo",
+        "search:Q1-topic-singular"
       ],
       "updatedAt": "2026-12-09T15:37:54Z"
     },
@@ -64056,7 +64183,8 @@
       },
       "discoverySources": [
         "bridge:npm",
-        "search:Q-auto-topic:mcp-app"
+        "search:Q-auto-topic:mcp-app",
+        "search:Q1-topic-singular"
       ],
       "updatedAt": "2026-12-01T11:22:09Z"
     },
@@ -64178,7 +64306,12 @@
         ],
         "hostEnhancementKind": []
       },
-      "updatedAt": "2026-11-16T13:53:08Z"
+      "updatedAt": "2026-11-16T13:53:08Z",
+      "_liveness": {
+        "missCount": 1,
+        "firstMissedAt": "2026-12-18T05:53:33.661Z",
+        "lastCheckedAt": "2026-12-18T05:53:33.661Z"
+      }
     },
     {
       "id": "z21100644__antigravity-pi-plugins--plugins-pi-quality-gate",
@@ -64239,7 +64372,12 @@
         ],
         "hostEnhancementKind": []
       },
-      "updatedAt": "2026-11-16T13:53:08Z"
+      "updatedAt": "2026-11-16T13:53:08Z",
+      "_liveness": {
+        "missCount": 1,
+        "firstMissedAt": "2026-12-18T05:53:33.661Z",
+        "lastCheckedAt": "2026-12-18T05:53:33.661Z"
+      }
     },
     {
       "id": "z2802985787-dot__antigravity-plugins--custom-persona",
