@@ -344,14 +344,34 @@
       "ownerId": 355444809,
       "repoFullName": "yuhuan-dev/antigravity-usage-monitor",
       "pluginRoot": ".",
-      "status": "active",
+      "status": "PRIVILEGE_REVIEW",
       "claimedSkills": [],
       "claimedAgents": [],
       "claimedMcpServers": [
         "usage-monitor_host"
       ],
       "registeredAt": "2026-11-27T03:22:04.828Z",
-      "nodeId": "R_kgDOVIKs4g"
+      "nodeId": "R_kgDOVIKs4g",
+      "lastEscalation": {
+        "fromVersion": "1.6.4",
+        "toVersion": "1.6.5",
+        "severity": "CRITICAL",
+        "reasons": [
+          "PATCH_BUMP_HIGH_PRIVILEGE_ADDITION"
+        ],
+        "escalation": {
+          "addedBadges": [],
+          "addedRemoteDomains": [],
+          "addedHookEvents": [],
+          "addedHostEnhancementKinds": [
+            "app-asar"
+          ],
+          "addedMcpServers": [],
+          "rulesTokenDelta": 0,
+          "suspiciousShellFindings": []
+        },
+        "detectedAt": "2026-12-18T13:13:51.726Z"
+      }
     },
     "archive-manager": {
       "entrySlug": "yukikaguraa__agy-archive-manager",
